@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Anthropic introduces Claude Opus 4.8",
+    "body": "Anthropic announced Claude Opus 4.8 for coding and agentic work.",
+    "sourceName": "Anthropic",
+    "sourceType": "official",
+    "url": "https://www.anthropic.com/news",
+    "publishedAt": "2026-05-28",
+    "language": "en",
+    "tags": ["model"]
+  },
+  {
+    "title": "Anthropic introduces Claude Opus 4.8",
+    "body": "Duplicate copy of the same Anthropic announcement.",
+    "sourceName": "Anthropic",
+    "sourceType": "official",
+    "url": "https://www.anthropic.com/news",
+    "publishedAt": "2026-05-28",
+    "language": "en",
+    "tags": ["model"]
+  }
+]

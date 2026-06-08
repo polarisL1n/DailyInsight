@@ -1,0 +1,11 @@
+[
+  {
+    "title": "AI policy item without source",
+    "body": "This malformed item is missing source metadata and should fail validation.",
+    "sourceType": "media",
+    "url": "https://example.com/ai-policy",
+    "publishedAt": "2026-06-03",
+    "language": "en",
+    "tags": ["policy"]
+  }
+]

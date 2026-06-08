@@ -1,0 +1,170 @@
+[
+  {
+    "title": "OpenAI publishes a frontier AI safety governance blueprint",
+    "body": "OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security.",
+    "sourceName": "OpenAI",
+    "sourceType": "official",
+    "url": "https://openai.com/index/frontier-safety-blueprint/",
+    "publishedAt": "2026-06-03",
+    "language": "en",
+    "tags": [
+      "policy",
+      "safety",
+      "frontier-ai"
+    ]
+  },
+  {
+    "title": "Anthropic introduces Claude Opus 4.8",
+    "body": "Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency.",
+    "sourceName": "Anthropic",
+    "sourceType": "official",
+    "url": "https://www.anthropic.com/news",
+    "publishedAt": "2026-05-28",
+    "language": "en",
+    "tags": [
+      "model",
+      "agent",
+      "coding"
+    ]
+  },
+  {
+    "title": "Anthropic raises Series H funding at a reported $965B valuation",
+    "body": "Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools.",
+    "sourceName": "Anthropic",
+    "sourceType": "official",
+    "url": "https://www.anthropic.com/news/series-h",
+    "publishedAt": "2026-05-28",
+    "language": "en",
+    "tags": [
+      "funding",
+      "enterprise",
+      "claude"
+    ]
+  },
+  {
+    "title": "Anthropic reportedly files confidential paperwork toward IPO",
+    "body": "AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies.",
+    "sourceName": "AP News",
+    "sourceType": "media",
+    "url": "https://apnews.com/article/572bb6cc12053c7aa95f775285cf4b73",
+    "publishedAt": "2026-06-01",
+    "language": "en",
+    "tags": [
+      "funding",
+      "ipo",
+      "capital"
+    ]
+  },
+  {
+    "title": "US executive order seeks early government testing access to powerful AI models",
+    "body": "Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk.",
+    "sourceName": "Washington Post",
+    "sourceType": "media",
+    "url": "https://www.washingtonpost.com/technology/2026/06/02/trump-signs-order-designed-give-government-early-look-powerful-ai-models/",
+    "publishedAt": "2026-06-02",
+    "language": "en",
+    "tags": [
+      "policy",
+      "safety",
+      "cybersecurity"
+    ]
+  },
+  {
+    "title": "ChatGPT release notes announce model retirement timeline",
+    "body": "OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management.",
+    "sourceName": "OpenAI Help Center",
+    "sourceType": "official",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publishedAt": "2026-06-04",
+    "language": "en",
+    "tags": [
+      "product",
+      "model-lifecycle",
+      "chatgpt"
+    ]
+  },
+  {
+    "title": "OpenAI and Dell partner to bring Codex to hybrid and on-prem enterprise environments",
+    "body": "OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options.",
+    "sourceName": "OpenAI",
+    "sourceType": "official",
+    "url": "https://openai.com/news/company-announcements/",
+    "publishedAt": "2026-05-18",
+    "language": "en",
+    "tags": [
+      "enterprise",
+      "coding",
+      "deployment"
+    ]
+  },
+  {
+    "title": "Anthropic expands compute partnership with Google and Broadcom",
+    "body": "Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling.",
+    "sourceName": "Anthropic",
+    "sourceType": "official",
+    "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+    "publishedAt": "2026-04-01",
+    "language": "en",
+    "tags": [
+      "infrastructure",
+      "compute",
+      "partnership"
+    ]
+  },
+  {
+    "title": "Anthropic discusses industry coordination for possible AI development pause",
+    "body": "Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research.",
+    "sourceName": "Washington Post",
+    "sourceType": "media",
+    "url": "https://www.washingtonpost.com/business/2026/06/05/anthropic-artificial-intelligence-ai/d62747ec-60f2-11f1-9c46-d6211372eede_story.html",
+    "publishedAt": "2026-06-05",
+    "language": "en",
+    "tags": [
+      "safety",
+      "policy",
+      "governance"
+    ]
+  },
+  {
+    "title": "Google positions AI across Search, Workspace, and Android",
+    "body": "A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model.",
+    "sourceName": "ProdDraft",
+    "sourceType": "media",
+    "url": "https://proddraft.com/blog/state-of-llms-june-2026/",
+    "publishedAt": "2026-06-07",
+    "language": "en",
+    "tags": [
+      "product",
+      "platform",
+      "google"
+    ]
+  },
+  {
+    "title": "机器之心关注多模态模型与智能体应用加速",
+    "body": "中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。",
+    "sourceName": "机器之心",
+    "sourceType": "media",
+    "url": "https://www.jiqizhixin.com/",
+    "publishedAt": "2026-06-06",
+    "language": "zh",
+    "tags": [
+      "application",
+      "agent",
+      "multimodal"
+    ]
+  },
+  {
+    "title": "量子位报道 AI 编程工具进入企业研发流程",
+    "body": "中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。",
+    "sourceName": "量子位",
+    "sourceType": "media",
+    "url": "https://www.qbitai.com/",
+    "publishedAt": "2026-06-06",
+    "language": "zh",
+    "tags": [
+      "coding",
+      "enterprise",
+      "agent"
+    ]
+  }
+]

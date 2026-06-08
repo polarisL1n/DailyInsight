@@ -1,0 +1,26 @@
+{
+  "name": "dailyinsight",
+  "version": "1.0.0",
+  "description": "AI 舆情分析日报系统 MVP",
+  "main": "dist/index.js",
+  "scripts": {
+    "demo": "tsx src/index.ts",
+    "dev": "tsx src/index.ts",
+    "eval": "tsx src/harness/evaluator.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "weilinqi",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.12",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4",
+    "vitest": "^4.1.8"
+  }
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 舆情分析日报</title>
+  <style>
+    :root { color-scheme: light; --ink:#17212b; --muted:#5b6875; --line:#d7dde3; --panel:#f7f9fb; --accent:#0b6b61; --warn:#a34800; --risk:#9a1c31; }
+    body { margin:0; font-family: Inter, "PingFang SC", "Microsoft YaHei", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color:var(--ink); background:#ffffff; }
+    main { max-width: 1120px; margin: 0 auto; padding: 32px 20px 56px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 28px; }
+    h1 { font-size: 34px; margin: 0 0 10px; letter-spacing: 0; }
+    h2 { font-size: 22px; margin: 34px 0 14px; }
+    h3 { font-size: 17px; margin: 0 0 8px; }
+    p, li { line-height: 1.55; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .grid { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .panel { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 16px; }
+    .metric { font-size: 28px; font-weight: 700; }
+    .charts { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .bar { display:flex; align-items:center; gap:10px; margin: 9px 0; }
+    .label { width: 128px; font-size: 13px; color: var(--muted); }
+    .track { flex:1; height: 12px; background:#e6eaee; border-radius: 4px; overflow:hidden; }
+    .fill { height:100%; background: var(--accent); }
+    .fill.warn { background: var(--warn); }
+    .fill.risk { background: var(--risk); }
+    table { width:100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align:left; border-bottom: 1px solid var(--line); padding: 10px 8px; vertical-align: top; }
+    a { color: var(--accent); }
+    @media (max-width: 820px) { .grid, .charts { grid-template-columns: 1fr; } .label { width: 104px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>AI 舆情分析日报</h1>
+      <p class="meta">生成时间：2026-06-08T08:00:00.000Z；样本规模：12 条已校验 AI 新闻。</p>
+    </header>
+
+    <section class="grid">
+      <div class="panel"><div class="metric">100%</div><div class="meta">Schema 通过率</div></div>
+      <div class="panel"><div class="metric">100%</div><div class="meta">证据覆盖率</div></div>
+      <div class="panel"><div class="metric">100%</div><div class="meta">报告完整度</div></div>
+    </section>
+
+    <h2>今日主要热点</h2>
+    
+    <section class="panel">
+      <h3>AI 治理与安全监管持续升温</h3>
+      <p>AI 治理与安全监管持续升温共出现在 3 条新闻中，来源包括 OpenAI, Washington Post。该主题的平均影响力评分为 4。</p>
+      <p class="meta">关联记录：e9f059ce36, d9d1b1b338, 8b3e42b398</p>
+    </section>
+  
+    <section class="panel">
+      <h3>资本市场继续押注前沿 AI 规模化</h3>
+      <p>资本市场继续押注前沿 AI 规模化共出现在 2 条新闻中，来源包括 Anthropic, AP News。该主题的平均影响力评分为 4。</p>
+      <p class="meta">关联记录：50f82dd3d4, 77533bc877</p>
+    </section>
+  
+    <section class="panel">
+      <h3>AI 正在进入企业级产品界面</h3>
+      <p>AI 正在进入企业级产品界面共出现在 2 条新闻中，来源包括 OpenAI, 量子位。该主题的平均影响力评分为 4。</p>
+      <p class="meta">关联记录：3e14a3b29e, ea4634b377</p>
+    </section>
+  
+    <section class="panel">
+      <h3>算力基础设施成为战略杠杆</h3>
+      <p>算力基础设施成为战略杠杆共出现在 1 条新闻中，来源包括 Anthropic。该主题的平均影响力评分为 4。</p>
+      <p class="meta">关联记录：23ef9ebbc7</p>
+    </section>
+  
+    <section class="panel">
+      <h3>前沿模型与智能体能力竞争加速</h3>
+      <p>前沿模型与智能体能力竞争加速共出现在 3 条新闻中，来源包括 Anthropic, OpenAI Help Center, ProdDraft。该主题的平均影响力评分为 3.67。</p>
+      <p class="meta">关联记录：1a6fd3a454, 2746fbe6df, 121ff44df4</p>
+    </section>
+  
+
+    <h2>重点事件深度分析</h2>
+    <section class="panel"><h3>AI 治理与安全监管持续升温</h3><p>AI 治理与安全监管持续升温共出现在 3 条新闻中，来源包括 OpenAI, Washington Post。该主题的平均影响力评分为 4。 该信号由 3 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。</p></section><section class="panel"><h3>资本市场继续押注前沿 AI 规模化</h3><p>资本市场继续押注前沿 AI 规模化共出现在 2 条新闻中，来源包括 Anthropic, AP News。该主题的平均影响力评分为 4。 该信号由 2 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。</p></section><section class="panel"><h3>AI 正在进入企业级产品界面</h3><p>AI 正在进入企业级产品界面共出现在 2 条新闻中，来源包括 OpenAI, 量子位。该主题的平均影响力评分为 4。 该信号由 2 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。</p></section>
+
+    <h2>趋势判断</h2>
+    <ul><li>官方来源占样本的 50%，产品发布、政策声明和企业合作类信息具备较好的可追溯性。</li><li>本次识别出 5 个热点主题，说明当日 AI 舆情并非由单一事件驱动，而是由模型、资本、治理、企业应用等多条线索共同推动。</li><li>3 条记录被标记为高风险，风险主要集中在治理、安全、网络安全和高级模型能力外溢等方向。</li><li>企业落地、代码智能体、部署控制和中英文技术社区讨论，是当前 AI 应用侧的连续信号。</li></ul>
+
+    <h2>风险与机会</h2>
+    <section class="charts">
+      <div class="panel"><h3>风险提示</h3><ul><li>风险等级为「高」；下游使用者应结合引用来源复核关键判断。</li><li>治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。</li><li>风险等级为「低」；下游使用者应结合引用来源复核关键判断。</li><li>风险等级为「中」；下游使用者应结合引用来源复核关键判断。</li><li>资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。</li></ul></div>
+      <div class="panel"><h3>机会提示</h3><ul><li>更清晰的政策框架有助于降低负责任部署的不确定性。</li><li>关注 OpenAI 的团队可将该信号用于产品、技术或风险路线规划。</li><li>模型能力提升有机会扩展代码、智能体和专业工作流等高价值场景。</li><li>关注 Anthropic 的团队可将该信号用于产品、技术或风险路线规划。</li><li>资本流入可能加速算力、人才和商业化扩张。</li><li>关注 AP News 的团队可将该信号用于产品、技术或风险路线规划。</li></ul></div>
+    </section>
+
+    <h2>可视化展示</h2>
+    <section class="charts">
+      <div class="panel"><h3>类别分布</h3><div class="bar"><div class="label">政策</div><div class="track"><div class="fill " style="width:100%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">模型</div><div class="track"><div class="fill " style="width:100%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">融资</div><div class="track"><div class="fill " style="width:67%"></div></div><span class="meta">2</span></div><div class="bar"><div class="label">产品</div><div class="track"><div class="fill " style="width:67%"></div></div><span class="meta">2</span></div><div class="bar"><div class="label">基础设施</div><div class="track"><div class="fill " style="width:33%"></div></div><span class="meta">1</span></div><div class="bar"><div class="label">应用</div><div class="track"><div class="fill " style="width:33%"></div></div><span class="meta">1</span></div></div>
+      <div class="panel"><h3>影响力排行</h3><div class="bar"><div class="label">OpenAI publishes a frontier AI safety gove</div><div class="track"><div class="fill warn" style="width:100%"></div></div><span class="meta">5</span></div><div class="bar"><div class="label">OpenAI and Dell partner to bring Codex to </div><div class="track"><div class="fill warn" style="width:100%"></div></div><span class="meta">5</span></div><div class="bar"><div class="label">Anthropic introduces Claude Opus 4.8</div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div><div class="bar"><div class="label">Anthropic raises Series H funding at a rep</div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div><div class="bar"><div class="label">Anthropic reportedly files confidential pa</div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div><div class="bar"><div class="label">US executive order seeks early government </div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div></div>
+      <div class="panel"><h3>风险态势</h3><div class="bar"><div class="label">高风险</div><div class="track"><div class="fill risk" style="width:50%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">中风险</div><div class="track"><div class="fill " style="width:50%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">低风险</div><div class="track"><div class="fill " style="width:100%"></div></div><span class="meta">6</span></div></div>
+    </section>
+
+    <h2>来源附录</h2>
+    <table>
+      <thead><tr><th>ID</th><th>标题</th><th>来源</th></tr></thead>
+      <tbody>
+        <tr><td>e9f059ce36</td><td><a href="https://openai.com/index/frontier-safety-blueprint/">OpenAI publishes a frontier AI safety governance blueprint</a></td><td>OpenAI</td></tr><tr><td>1a6fd3a454</td><td><a href="https://www.anthropic.com/news">Anthropic introduces Claude Opus 4.8</a></td><td>Anthropic</td></tr><tr><td>50f82dd3d4</td><td><a href="https://www.anthropic.com/news/series-h">Anthropic raises Series H funding at a reported $965B valuation</a></td><td>Anthropic</td></tr><tr><td>77533bc877</td><td><a href="https://apnews.com/article/572bb6cc12053c7aa95f775285cf4b73">Anthropic reportedly files confidential paperwork toward IPO</a></td><td>AP News</td></tr><tr><td>d9d1b1b338</td><td><a href="https://www.washingtonpost.com/technology/2026/06/02/trump-signs-order-designed-give-government-early-look-powerful-ai-models/">US executive order seeks early government testing access to powerful AI models</a></td><td>Washington Post</td></tr><tr><td>2746fbe6df</td><td><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">ChatGPT release notes announce model retirement timeline</a></td><td>OpenAI Help Center</td></tr><tr><td>3e14a3b29e</td><td><a href="https://openai.com/news/company-announcements/">OpenAI and Dell partner to bring Codex to hybrid and on-prem enterprise environments</a></td><td>OpenAI</td></tr><tr><td>23ef9ebbc7</td><td><a href="https://www.anthropic.com/news/google-broadcom-partnership-compute">Anthropic expands compute partnership with Google and Broadcom</a></td><td>Anthropic</td></tr><tr><td>8b3e42b398</td><td><a href="https://www.washingtonpost.com/business/2026/06/05/anthropic-artificial-intelligence-ai/d62747ec-60f2-11f1-9c46-d6211372eede_story.html">Anthropic discusses industry coordination for possible AI development pause</a></td><td>Washington Post</td></tr><tr><td>121ff44df4</td><td><a href="https://proddraft.com/blog/state-of-llms-june-2026/">Google positions AI across Search, Workspace, and Android</a></td><td>ProdDraft</td></tr><tr><td>5f6b4b8246</td><td><a href="https://www.jiqizhixin.com/">机器之心关注多模态模型与智能体应用加速</a></td><td>机器之心</td></tr><tr><td>ea4634b377</td><td><a href="https://www.qbitai.com/">量子位报道 AI 编程工具进入企业研发流程</a></td><td>量子位</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

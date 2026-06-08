@@ -1,0 +1,551 @@
+{
+  "valid": [
+    {
+      "id": "e9f059ce36",
+      "title": "OpenAI publishes a frontier AI safety governance blueprint",
+      "source": {
+        "name": "OpenAI",
+        "type": "official",
+        "url": "https://openai.com/index/frontier-safety-blueprint/"
+      },
+      "publishedAt": "2026-06-03T00:00:00.000Z",
+      "language": "en",
+      "category": "policy",
+      "eventType": "regulation",
+      "entities": [
+        {
+          "name": "OpenAI",
+          "type": "company"
+        }
+      ],
+      "summary": "OpenAI 发布的信息被归类为「政策 / 监管」。核心内容：OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security.",
+      "keyFacts": [
+        "OpenAI 于 2026-06-03 发布或报道该信息。",
+        "该信息被归类为「政策」，事件类型为「监管」。",
+        "OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security."
+      ],
+      "impactScore": 5,
+      "sentiment": "positive",
+      "riskLevel": "high",
+      "opportunities": [
+        "更清晰的政策框架有助于降低负责任部署的不确定性。",
+        "关注 OpenAI 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+        "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "OpenAI",
+          "url": "https://openai.com/index/frontier-safety-blueprint/",
+          "quote": "OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security."
+        }
+      ]
+    },
+    {
+      "id": "1a6fd3a454",
+      "title": "Anthropic introduces Claude Opus 4.8",
+      "source": {
+        "name": "Anthropic",
+        "type": "official",
+        "url": "https://www.anthropic.com/news"
+      },
+      "publishedAt": "2026-05-28T00:00:00.000Z",
+      "language": "en",
+      "category": "model",
+      "eventType": "release",
+      "entities": [
+        {
+          "name": "Anthropic",
+          "type": "company"
+        },
+        {
+          "name": "Claude",
+          "type": "product"
+        },
+        {
+          "name": "Claude Opus",
+          "type": "model"
+        }
+      ],
+      "summary": "Anthropic 发布的信息被归类为「模型 / 发布」。核心内容：Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency.",
+      "keyFacts": [
+        "Anthropic 于 2026-05-28 发布或报道该信息。",
+        "该信息被归类为「模型」，事件类型为「发布」。",
+        "Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency."
+      ],
+      "impactScore": 4,
+      "sentiment": "positive",
+      "riskLevel": "low",
+      "opportunities": [
+        "模型能力提升有机会扩展代码、智能体和专业工作流等高价值场景。",
+        "关注 Anthropic 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "Anthropic",
+          "url": "https://www.anthropic.com/news",
+          "quote": "Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency."
+        }
+      ]
+    },
+    {
+      "id": "50f82dd3d4",
+      "title": "Anthropic raises Series H funding at a reported $965B valuation",
+      "source": {
+        "name": "Anthropic",
+        "type": "official",
+        "url": "https://www.anthropic.com/news/series-h"
+      },
+      "publishedAt": "2026-05-28T00:00:00.000Z",
+      "language": "en",
+      "category": "funding",
+      "eventType": "investment",
+      "entities": [
+        {
+          "name": "Anthropic",
+          "type": "company"
+        },
+        {
+          "name": "Claude",
+          "type": "product"
+        }
+      ],
+      "summary": "Anthropic 发布的信息被归类为「融资 / 投资」。核心内容：Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools.",
+      "keyFacts": [
+        "Anthropic 于 2026-05-28 发布或报道该信息。",
+        "该信息被归类为「融资」，事件类型为「投资」。",
+        "Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools."
+      ],
+      "impactScore": 4,
+      "sentiment": "positive",
+      "riskLevel": "medium",
+      "opportunities": [
+        "资本流入可能加速算力、人才和商业化扩张。",
+        "关注 Anthropic 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+        "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "Anthropic",
+          "url": "https://www.anthropic.com/news/series-h",
+          "quote": "Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools."
+        }
+      ]
+    },
+    {
+      "id": "77533bc877",
+      "title": "Anthropic reportedly files confidential paperwork toward IPO",
+      "source": {
+        "name": "AP News",
+        "type": "media",
+        "url": "https://apnews.com/article/572bb6cc12053c7aa95f775285cf4b73"
+      },
+      "publishedAt": "2026-06-01T00:00:00.000Z",
+      "language": "en",
+      "category": "funding",
+      "eventType": "investment",
+      "entities": [
+        {
+          "name": "Anthropic",
+          "type": "company"
+        }
+      ],
+      "summary": "AP News 发布的信息被归类为「融资 / 投资」。核心内容：AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies.",
+      "keyFacts": [
+        "AP News 于 2026-06-01 发布或报道该信息。",
+        "该信息被归类为「融资」，事件类型为「投资」。",
+        "AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies."
+      ],
+      "impactScore": 4,
+      "sentiment": "positive",
+      "riskLevel": "medium",
+      "opportunities": [
+        "资本流入可能加速算力、人才和商业化扩张。",
+        "关注 AP News 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+        "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "AP News",
+          "url": "https://apnews.com/article/572bb6cc12053c7aa95f775285cf4b73",
+          "quote": "AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies."
+        }
+      ]
+    },
+    {
+      "id": "d9d1b1b338",
+      "title": "US executive order seeks early government testing access to powerful AI models",
+      "source": {
+        "name": "Washington Post",
+        "type": "media",
+        "url": "https://www.washingtonpost.com/technology/2026/06/02/trump-signs-order-designed-give-government-early-look-powerful-ai-models/"
+      },
+      "publishedAt": "2026-06-02T00:00:00.000Z",
+      "language": "en",
+      "category": "policy",
+      "eventType": "regulation",
+      "entities": [
+        {
+          "name": "US AI Executive Order",
+          "type": "policy"
+        }
+      ],
+      "summary": "Washington Post 发布的信息被归类为「政策 / 监管」。核心内容：Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk.",
+      "keyFacts": [
+        "Washington Post 于 2026-06-02 发布或报道该信息。",
+        "该信息被归类为「政策」，事件类型为「监管」。",
+        "Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk."
+      ],
+      "impactScore": 4,
+      "sentiment": "mixed",
+      "riskLevel": "high",
+      "opportunities": [
+        "更清晰的政策框架有助于降低负责任部署的不确定性。",
+        "关注 Washington Post 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+        "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/06/02/trump-signs-order-designed-give-government-early-look-powerful-ai-models/",
+          "quote": "Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk."
+        }
+      ]
+    },
+    {
+      "id": "2746fbe6df",
+      "title": "ChatGPT release notes announce model retirement timeline",
+      "source": {
+        "name": "OpenAI Help Center",
+        "type": "official",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      "publishedAt": "2026-06-04T00:00:00.000Z",
+      "language": "en",
+      "category": "model",
+      "eventType": "release",
+      "entities": [
+        {
+          "name": "OpenAI",
+          "type": "company"
+        },
+        {
+          "name": "ChatGPT",
+          "type": "product"
+        }
+      ],
+      "summary": "OpenAI Help Center 发布的信息被归类为「模型 / 发布」。核心内容：OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management.",
+      "keyFacts": [
+        "OpenAI Help Center 于 2026-06-04 发布或报道该信息。",
+        "该信息被归类为「模型」，事件类型为「发布」。",
+        "OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management."
+      ],
+      "impactScore": 4,
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "opportunities": [
+        "模型能力提升有机会扩展代码、智能体和专业工作流等高价值场景。",
+        "关注 OpenAI Help Center 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "quote": "OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management."
+        }
+      ]
+    },
+    {
+      "id": "3e14a3b29e",
+      "title": "OpenAI and Dell partner to bring Codex to hybrid and on-prem enterprise environments",
+      "source": {
+        "name": "OpenAI",
+        "type": "official",
+        "url": "https://openai.com/news/company-announcements/"
+      },
+      "publishedAt": "2026-05-18T00:00:00.000Z",
+      "language": "en",
+      "category": "product",
+      "eventType": "partnership",
+      "entities": [
+        {
+          "name": "OpenAI",
+          "type": "company"
+        },
+        {
+          "name": "Dell Technologies",
+          "type": "company"
+        },
+        {
+          "name": "Codex",
+          "type": "product"
+        }
+      ],
+      "summary": "OpenAI 发布的信息被归类为「产品 / 合作」。核心内容：OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options.",
+      "keyFacts": [
+        "OpenAI 于 2026-05-18 发布或报道该信息。",
+        "该信息被归类为「产品」，事件类型为「合作」。",
+        "OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options."
+      ],
+      "impactScore": 5,
+      "sentiment": "positive",
+      "riskLevel": "low",
+      "opportunities": [
+        "产品集成能把 AI 能力转化为更可复制的企业采用路径。",
+        "关注 OpenAI 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "OpenAI",
+          "url": "https://openai.com/news/company-announcements/",
+          "quote": "OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options."
+        }
+      ]
+    },
+    {
+      "id": "23ef9ebbc7",
+      "title": "Anthropic expands compute partnership with Google and Broadcom",
+      "source": {
+        "name": "Anthropic",
+        "type": "official",
+        "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute"
+      },
+      "publishedAt": "2026-04-01T00:00:00.000Z",
+      "language": "en",
+      "category": "infrastructure",
+      "eventType": "partnership",
+      "entities": [
+        {
+          "name": "Anthropic",
+          "type": "company"
+        },
+        {
+          "name": "Google",
+          "type": "company"
+        },
+        {
+          "name": "Broadcom",
+          "type": "company"
+        },
+        {
+          "name": "Claude",
+          "type": "product"
+        }
+      ],
+      "summary": "Anthropic 发布的信息被归类为「基础设施 / 合作」。核心内容：Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling.",
+      "keyFacts": [
+        "Anthropic 于 2026-04-01 发布或报道该信息。",
+        "该信息被归类为「基础设施」，事件类型为「合作」。",
+        "Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling."
+      ],
+      "impactScore": 4,
+      "sentiment": "positive",
+      "riskLevel": "medium",
+      "opportunities": [
+        "算力合作有机会改善模型供给能力和训练容量。",
+        "关注 Anthropic 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+        "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "Anthropic",
+          "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+          "quote": "Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling."
+        }
+      ]
+    },
+    {
+      "id": "8b3e42b398",
+      "title": "Anthropic discusses industry coordination for possible AI development pause",
+      "source": {
+        "name": "Washington Post",
+        "type": "media",
+        "url": "https://www.washingtonpost.com/business/2026/06/05/anthropic-artificial-intelligence-ai/d62747ec-60f2-11f1-9c46-d6211372eede_story.html"
+      },
+      "publishedAt": "2026-06-05T00:00:00.000Z",
+      "language": "en",
+      "category": "policy",
+      "eventType": "regulation",
+      "entities": [
+        {
+          "name": "Anthropic",
+          "type": "company"
+        }
+      ],
+      "summary": "Washington Post 发布的信息被归类为「政策 / 监管」。核心内容：Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research.",
+      "keyFacts": [
+        "Washington Post 于 2026-06-05 发布或报道该信息。",
+        "该信息被归类为「政策」，事件类型为「监管」。",
+        "Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research."
+      ],
+      "impactScore": 3,
+      "sentiment": "mixed",
+      "riskLevel": "high",
+      "opportunities": [
+        "更清晰的政策框架有助于降低负责任部署的不确定性。",
+        "关注 Washington Post 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+        "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/06/05/anthropic-artificial-intelligence-ai/d62747ec-60f2-11f1-9c46-d6211372eede_story.html",
+          "quote": "Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research."
+        }
+      ]
+    },
+    {
+      "id": "121ff44df4",
+      "title": "Google positions AI across Search, Workspace, and Android",
+      "source": {
+        "name": "ProdDraft",
+        "type": "media",
+        "url": "https://proddraft.com/blog/state-of-llms-june-2026/"
+      },
+      "publishedAt": "2026-06-07T00:00:00.000Z",
+      "language": "en",
+      "category": "model",
+      "eventType": "adoption",
+      "entities": [
+        {
+          "name": "Google",
+          "type": "company"
+        }
+      ],
+      "summary": "ProdDraft 发布的信息被归类为「模型 / 采用」。核心内容：A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model.",
+      "keyFacts": [
+        "ProdDraft 于 2026-06-07 发布或报道该信息。",
+        "该信息被归类为「模型」，事件类型为「采用」。",
+        "A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model."
+      ],
+      "impactScore": 3,
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "opportunities": [
+        "模型能力提升有机会扩展代码、智能体和专业工作流等高价值场景。",
+        "关注 ProdDraft 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "ProdDraft",
+          "url": "https://proddraft.com/blog/state-of-llms-june-2026/",
+          "quote": "A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model."
+        }
+      ]
+    },
+    {
+      "id": "5f6b4b8246",
+      "title": "机器之心关注多模态模型与智能体应用加速",
+      "source": {
+        "name": "机器之心",
+        "type": "media",
+        "url": "https://www.jiqizhixin.com/"
+      },
+      "publishedAt": "2026-06-06T00:00:00.000Z",
+      "language": "zh",
+      "category": "application",
+      "eventType": "adoption",
+      "entities": [
+        {
+          "name": "机器之心",
+          "type": "institution"
+        }
+      ],
+      "summary": "机器之心 发布的信息被归类为「应用 / 采用」。核心内容：中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。",
+      "keyFacts": [
+        "机器之心 于 2026-06-06 发布或报道该信息。",
+        "该信息被归类为「应用」，事件类型为「采用」。",
+        "中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。"
+      ],
+      "impactScore": 2,
+      "sentiment": "neutral",
+      "riskLevel": "low",
+      "opportunities": [
+        "应用落地正在推动 AI 从实验阶段进入业务流程。",
+        "关注 机器之心 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "机器之心",
+          "url": "https://www.jiqizhixin.com/",
+          "quote": "中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。"
+        }
+      ]
+    },
+    {
+      "id": "ea4634b377",
+      "title": "量子位报道 AI 编程工具进入企业研发流程",
+      "source": {
+        "name": "量子位",
+        "type": "media",
+        "url": "https://www.qbitai.com/"
+      },
+      "publishedAt": "2026-06-06T00:00:00.000Z",
+      "language": "zh",
+      "category": "product",
+      "eventType": "adoption",
+      "entities": [
+        {
+          "name": "量子位",
+          "type": "institution"
+        }
+      ],
+      "summary": "量子位 发布的信息被归类为「产品 / 采用」。核心内容：中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。",
+      "keyFacts": [
+        "量子位 于 2026-06-06 发布或报道该信息。",
+        "该信息被归类为「产品」，事件类型为「采用」。",
+        "中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。"
+      ],
+      "impactScore": 3,
+      "sentiment": "positive",
+      "riskLevel": "low",
+      "opportunities": [
+        "产品集成能把 AI 能力转化为更可复制的企业采用路径。",
+        "关注 量子位 的团队可将该信号用于产品、技术或风险路线规划。"
+      ],
+      "risks": [
+        "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+      ],
+      "evidence": [
+        {
+          "sourceName": "量子位",
+          "url": "https://www.qbitai.com/",
+          "quote": "中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。"
+        }
+      ]
+    }
+  ],
+  "invalid": []
+}
