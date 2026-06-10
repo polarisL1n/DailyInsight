@@ -3,60 +3,74 @@
   "stages": [
     {
       "name": "ingest",
-      "startedAt": "2026-06-10T02:42:34.831Z",
-      "completedAt": "2026-06-10T02:42:34.833Z",
+      "startedAt": "2026-06-10T03:31:51.007Z",
+      "completedAt": "2026-06-10T03:31:51.009Z",
       "durationMs": 2,
       "inputCount": 0,
-      "outputCount": 20,
+      "outputCount": 10,
       "warnings": [],
       "errors": []
     },
     {
       "name": "normalize",
-      "startedAt": "2026-06-10T02:42:34.833Z",
-      "completedAt": "2026-06-10T02:42:34.835Z",
+      "startedAt": "2026-06-10T03:31:51.009Z",
+      "completedAt": "2026-06-10T03:31:51.011Z",
       "durationMs": 2,
-      "inputCount": 20,
-      "outputCount": 20,
+      "inputCount": 10,
+      "outputCount": 10,
       "warnings": [],
       "errors": []
     },
     {
       "name": "extract",
-      "startedAt": "2026-06-10T02:42:34.835Z",
-      "completedAt": "2026-06-10T02:42:34.847Z",
-      "durationMs": 12,
-      "inputCount": 20,
-      "outputCount": 20,
+      "startedAt": "2026-06-10T03:31:51.011Z",
+      "completedAt": "2026-06-10T03:31:51.019Z",
+      "durationMs": 8,
+      "inputCount": 10,
+      "outputCount": 10,
       "warnings": [],
       "errors": []
     },
     {
       "name": "validate",
-      "startedAt": "2026-06-10T02:42:34.847Z",
-      "completedAt": "2026-06-10T02:42:34.849Z",
+      "startedAt": "2026-06-10T03:31:51.019Z",
+      "completedAt": "2026-06-10T03:31:51.021Z",
       "durationMs": 2,
-      "inputCount": 20,
-      "outputCount": 20,
+      "inputCount": 10,
+      "outputCount": 10,
       "warnings": [],
+      "errors": []
+    },
+    {
+      "name": "brief",
+      "startedAt": "2026-06-10T03:31:51.021Z",
+      "completedAt": "2026-06-10T03:34:44.822Z",
+      "durationMs": 173801,
+      "inputCount": 10,
+      "outputCount": 8,
+      "warnings": [
+        "OpenRouter article briefing enabled with model ~anthropic/claude-fable-latest."
+      ],
       "errors": []
     },
     {
       "name": "analyze",
-      "startedAt": "2026-06-10T02:42:34.849Z",
-      "completedAt": "2026-06-10T02:42:34.850Z",
-      "durationMs": 1,
-      "inputCount": 20,
-      "outputCount": 5,
-      "warnings": [],
+      "startedAt": "2026-06-10T03:34:44.822Z",
+      "completedAt": "2026-06-10T03:36:33.815Z",
+      "durationMs": 108993,
+      "inputCount": 10,
+      "outputCount": 4,
+      "warnings": [
+        "openrouter analysis enabled with model ~anthropic/claude-fable-latest."
+      ],
       "errors": []
     },
     {
       "name": "render",
-      "startedAt": "2026-06-10T02:42:34.852Z",
-      "completedAt": "2026-06-10T02:42:34.853Z",
-      "durationMs": 1,
-      "inputCount": 5,
+      "startedAt": "2026-06-10T03:36:33.817Z",
+      "completedAt": "2026-06-10T03:36:33.819Z",
+      "durationMs": 2,
+      "inputCount": 4,
       "outputCount": 2,
       "warnings": [],
       "errors": []

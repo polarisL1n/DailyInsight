@@ -108,10 +108,24 @@ export const editorialItemSchema = z.object({
   relatedItemIds: z.array(z.string()).min(1)
 });
 
+export const articleBriefSchema = z.object({
+  id: z.string().min(4),
+  titleZh: z.string().min(5),
+  sourceTitle: z.string().min(5),
+  sourceName: z.string().min(2),
+  url: z.string().url(),
+  publishedAt: z.string().datetime(),
+  tags: z.array(z.string()).min(1),
+  whatHappened: z.string().min(40),
+  background: z.string().min(20),
+  whyItMatters: z.string().min(30)
+});
+
 export const analysisSchema = z.object({
   generatedAt: z.string().datetime(),
   frontPage: frontPageSchema,
   editorialItems: z.array(editorialItemSchema).min(1).max(8),
+  articleBriefs: z.array(articleBriefSchema).min(1).max(8),
   topHotspots: z.array(hotspotSchema).min(1),
   themeBriefs: z.array(themeBriefSchema).min(1),
   deepDives: z.array(z.object({
@@ -159,6 +173,7 @@ export const traceSchema = z.object({
 export type RawNewsItem = z.infer<typeof rawNewsItemSchema>;
 export type NormalizedNewsItem = z.infer<typeof normalizedNewsItemSchema>;
 export type InsightItem = z.infer<typeof insightItemSchema>;
+export type ArticleBrief = z.infer<typeof articleBriefSchema>;
 export type Analysis = z.infer<typeof analysisSchema>;
 export type Metrics = z.infer<typeof metricsSchema>;
 export type TraceStage = z.infer<typeof traceStageSchema>;

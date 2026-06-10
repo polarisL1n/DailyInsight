@@ -66,6 +66,7 @@ Tavily 只负责搜索和正文抽取，后续结构化、校验、分析、评�
 ```bash
 OPENROUTER_API_KEY=sk-or-你的-key
 USE_LLM=true
+USE_LLM_EXTRACT=false
 LLM_PROVIDER=openrouter
 OPENROUTER_MODEL=~anthropic/claude-fable-latest
 OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
@@ -80,7 +81,7 @@ npm run ingest:live
 npm run demo:live
 ```
 
-OpenRouter 输出仍然会经过 Zod Schema 校验；如果模型输出不符合结构化契约，系统会回退到 deterministic 结果，保证 pipeline 可跑通。
+默认情况下，OpenRouter 主要用于逐条新闻理解和日报撰写；结构化抽取仍使用 deterministic 逻辑，减少慢调用和 schema fallback。若希望连抽取阶段也交给模型，可以设置 `USE_LLM_EXTRACT=true`。OpenRouter 输出仍然会经过 Zod Schema 校验；如果模型输出不符合结构化契约，系统会回退到 deterministic 结果，保证 pipeline 可跑通。
 
 如果需要切回 DeepSeek，可以设置：
 

@@ -33,6 +33,7 @@ export async function extractInsightsWithDeepSeek(items: NormalizedNewsItem[], o
 
   for (let index = 0; index < items.length; index += 1) {
     const item = items[index];
+    console.log(`[extract:deepseek] (${index + 1}/${items.length}) extracting ${item.title}`);
     const fallbackItem = fallback[index];
     const content = await createJsonCompletion(options, [
       {
@@ -83,8 +84,10 @@ export async function extractInsightsWithDeepSeek(items: NormalizedNewsItem[], o
       });
 
       extracted.push(parsed.success ? parsed.data : fallbackItem);
+      console.log(`[extract:deepseek] (${index + 1}/${items.length}) ${parsed.success ? "done" : "schema fallback"}`);
     } catch {
       extracted.push(fallbackItem);
+      console.log(`[extract:deepseek] (${index + 1}/${items.length}) parse fallback`);
     }
   }
 
@@ -126,6 +129,7 @@ export async function analyzeInsightsWithDeepSeek(items: InsightItem[], generate
     const parsed = analysisSchema.safeParse({
       ...JSON.parse(content),
       generatedAt,
+      articleBriefs: fallback.articleBriefs,
       sourceAppendix: fallback.sourceAppendix
     });
 

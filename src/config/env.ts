@@ -11,6 +11,7 @@ export type RuntimeConfig = {
   deepSeekModel: string;
   deepSeekBaseUrl: string;
   useLlm: boolean;
+  useLlmExtract: boolean;
   llmProvider: "openrouter" | "deepseek";
   newsLimit: number;
   tavilyDays: number;
@@ -27,6 +28,7 @@ export function getRuntimeConfig(): RuntimeConfig {
     deepSeekModel: process.env.DEEPSEEK_MODEL ?? "deepseek-v4-flash",
     deepSeekBaseUrl: process.env.DEEPSEEK_BASE_URL ?? "https://api.deepseek.com",
     useLlm: process.env.USE_LLM === "true",
+    useLlmExtract: process.env.USE_LLM_EXTRACT === "true",
     llmProvider,
     newsLimit: Number(process.env.NEWS_LIMIT ?? 20),
     tavilyDays: Number(process.env.TAVILY_DAYS ?? 7)

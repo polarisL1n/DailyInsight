@@ -58,6 +58,18 @@ export async function fetchTavilyNews(options: TavilyIngestOptions): Promise<Raw
   return dedupeByUrlAndTitle(rawItems).slice(0, maxItems);
 }
 
+export async function fetchTavilyArticleContext(apiKey: string, title: string, sourceName: string): Promise<string> {
+  const results = await searchTavily(apiKey, `${title} ${sourceName}`, 3);
+  const urls = results.map((result) => result.url).slice(0, 3);
+  const extracted = await extractTavily(apiKey, urls);
+  const snippets = results
+    .map((result) => cleanBody(extracted.get(result.url) || result.raw_content || result.content || ""))
+    .filter((content) => content.length > 80)
+    .slice(0, 2);
+
+  return snippets.join("\n\n").slice(0, 6000);
+}
+
 async function searchTavily(apiKey: string, query: string, maxResults: number): Promise<TavilySearchResult[]> {
   const response = await callTavily("https://api.tavily.com/search", apiKey, {
     query,

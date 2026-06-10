@@ -1,0 +1,138 @@
+[
+  {
+    "id": "e9f059ce36",
+    "titleZh": "OpenAI相关治理议题升温",
+    "sourceTitle": "OpenAI publishes a frontier AI safety governance blueprint",
+    "sourceName": "OpenAI",
+    "url": "https://openai.com/index/frontier-safety-blueprint/",
+    "publishedAt": "2026-06-03T00:00:00.000Z",
+    "tags": [
+      "政策",
+      "高风险",
+      "OpenAI",
+      "2026-06-03"
+    ],
+    "whatHappened": "OpenAI相关消息显示，监管、安全评估和治理框架的集中讨论正在成为这条新闻的核心。具体来看，OpenAI 于 2026-06-03 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "监管和治理议题升温，背景是模型能力推进速度快于制度、审计和责任划分的成熟速度。",
+    "whyItMatters": "它说明行业正在被迫回答一个更现实的问题：能力可以继续扩张，但发布和部署是否需要更清晰的边界。"
+  },
+  {
+    "id": "3e14a3b29e",
+    "titleZh": "OpenAI、Dell Technologies推进 AI 产品化落地",
+    "sourceTitle": "OpenAI and Dell partner to bring Codex to hybrid and on-prem enterprise environments",
+    "sourceName": "OpenAI",
+    "url": "https://openai.com/news/company-announcements/",
+    "publishedAt": "2026-05-18T00:00:00.000Z",
+    "tags": [
+      "产品",
+      "低风险",
+      "OpenAI",
+      "2026-05-18"
+    ],
+    "whatHappened": "OpenAI、Dell Technologies、Codex相关消息显示，AI 从能力展示走向产品化和企业工作流正在成为这条新闻的核心。具体来看，OpenAI 于 2026-05-18 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "AI 产品化正在进入企业流程，真正的难点从能力展示转向部署、权限和组织采用。",
+    "whyItMatters": "这类消息的重点在于 AI 是否真的进入可持续使用场景，而不是停留在演示和试点。"
+  },
+  {
+    "id": "d9d1b1b338",
+    "titleZh": "US AI Executive Order相关治理议题升温",
+    "sourceTitle": "US executive order seeks early government testing access to powerful AI models",
+    "sourceName": "Washington Post",
+    "url": "https://www.washingtonpost.com/technology/2026/06/02/trump-signs-order-designed-give-government-early-look-powerful-ai-models/",
+    "publishedAt": "2026-06-02T00:00:00.000Z",
+    "tags": [
+      "政策",
+      "高风险",
+      "Washington Post",
+      "2026-06-02"
+    ],
+    "whatHappened": "US AI Executive Order相关消息显示，监管、安全评估和治理框架的集中讨论正在成为这条新闻的核心。具体来看，Washington Post 于 2026-06-02 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "监管和治理议题升温，背景是模型能力推进速度快于制度、审计和责任划分的成熟速度。",
+    "whyItMatters": "它说明行业正在被迫回答一个更现实的问题：能力可以继续扩张，但发布和部署是否需要更清晰的边界。"
+  },
+  {
+    "id": "50f82dd3d4",
+    "titleZh": "Anthropic、Claude相关资本与上市预期继续发酵",
+    "sourceTitle": "Anthropic raises Series H funding at a reported $965B valuation",
+    "sourceName": "Anthropic",
+    "url": "https://www.anthropic.com/news/series-h",
+    "publishedAt": "2026-05-28T00:00:00.000Z",
+    "tags": [
+      "融资",
+      "中风险",
+      "Anthropic",
+      "2026-05-28"
+    ],
+    "whatHappened": "Anthropic、Claude相关消息显示，资本、估值和上市预期对 AI 竞争的推动正在成为这条新闻的核心。具体来看，Anthropic 于 2026-05-28 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "资本持续押注前沿 AI，但高估值也要求公司更快证明商业化和基础设施能力。",
+    "whyItMatters": "它反映资本仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。"
+  },
+  {
+    "id": "23ef9ebbc7",
+    "titleZh": "Anthropic、Google相关算力与基础设施动作值得关注",
+    "sourceTitle": "Anthropic expands compute partnership with Google and Broadcom",
+    "sourceName": "Anthropic",
+    "url": "https://www.anthropic.com/news/google-broadcom-partnership-compute",
+    "publishedAt": "2026-04-01T00:00:00.000Z",
+    "tags": [
+      "基础设施",
+      "中风险",
+      "Anthropic",
+      "2026-04-01"
+    ],
+    "whatHappened": "Anthropic、Google、Broadcom、Claude相关消息显示，算力、平台和关键基础设施的重要性上升正在成为这条新闻的核心。具体来看，Anthropic 于 2026-04-01 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "算力、云平台和关键基础设施正在成为 AI 竞争中越来越硬的约束。",
+    "whyItMatters": "它说明 AI 竞争正在从模型本身延伸到供应链、部署位置和成本结构。"
+  },
+  {
+    "id": "77533bc877",
+    "titleZh": "Anthropic相关资本与上市预期继续发酵",
+    "sourceTitle": "Anthropic reportedly files confidential paperwork toward IPO",
+    "sourceName": "AP News",
+    "url": "https://apnews.com/article/572bb6cc12053c7aa95f775285cf4b73",
+    "publishedAt": "2026-06-01T00:00:00.000Z",
+    "tags": [
+      "融资",
+      "中风险",
+      "AP News",
+      "2026-06-01"
+    ],
+    "whatHappened": "Anthropic相关消息显示，资本、估值和上市预期对 AI 竞争的推动正在成为这条新闻的核心。具体来看，AP News 于 2026-06-01 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "资本持续押注前沿 AI，但高估值也要求公司更快证明商业化和基础设施能力。",
+    "whyItMatters": "它反映资本仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。"
+  },
+  {
+    "id": "1a6fd3a454",
+    "titleZh": "Anthropic、Claude释放模型能力新信号",
+    "sourceTitle": "Anthropic introduces Claude Opus 4.8",
+    "sourceName": "Anthropic",
+    "url": "https://www.anthropic.com/news",
+    "publishedAt": "2026-05-28T00:00:00.000Z",
+    "tags": [
+      "模型",
+      "低风险",
+      "Anthropic",
+      "2026-05-28"
+    ],
+    "whatHappened": "Anthropic、Claude、Claude Opus相关消息显示，前沿模型发布、能力提升和智能体化竞争正在成为这条新闻的核心。具体来看，Anthropic 于 2026-05-28 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "前沿模型竞争正在从单纯参数和跑分，延伸到智能体能力、工具使用和安全边界。",
+    "whyItMatters": "值得注意的是，模型能力提升本身已经不是唯一看点，关键在于它会怎样改变开发者工具、企业流程和风险控制。"
+  },
+  {
+    "id": "2746fbe6df",
+    "titleZh": "OpenAI、ChatGPT释放模型能力新信号",
+    "sourceTitle": "ChatGPT release notes announce model retirement timeline",
+    "sourceName": "OpenAI Help Center",
+    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "publishedAt": "2026-06-04T00:00:00.000Z",
+    "tags": [
+      "模型",
+      "低风险",
+      "OpenAI Help Center",
+      "2026-06-04"
+    ],
+    "whatHappened": "OpenAI、ChatGPT相关消息显示，前沿模型发布、能力提升和智能体化竞争正在成为这条新闻的核心。具体来看，OpenAI Help Center 于 2026-06-04 发布或报道该信息。 这说明该事件不只是一个标题，而是对当前 AI 产业节奏释放了可观察信号。",
+    "background": "前沿模型竞争正在从单纯参数和跑分，延伸到智能体能力、工具使用和安全边界。",
+    "whyItMatters": "值得注意的是，模型能力提升本身已经不是唯一看点，关键在于它会怎样改变开发者工具、企业流程和风险控制。"
+  }
+]

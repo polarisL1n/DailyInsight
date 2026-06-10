@@ -1,7 +1,7 @@
-import type { Analysis, InsightItem } from "../core/schema.js";
+import type { Analysis, ArticleBrief, InsightItem } from "../core/schema.js";
 import { average } from "../core/scoring.js";
 
-export function analyzeInsights(items: InsightItem[], generatedAt = new Date().toISOString()): Analysis {
+export function analyzeInsights(items: InsightItem[], generatedAt = new Date().toISOString(), articleBriefs: ArticleBrief[] = []): Analysis {
   const grouped = groupByCategory(items);
   const topHotspots = [...grouped.entries()]
     .map(([category, categoryItems]) => ({
@@ -13,7 +13,8 @@ export function analyzeInsights(items: InsightItem[], generatedAt = new Date().t
     .sort((a, b) => hotspotScore(b) - hotspotScore(a))
     .slice(0, 5);
   const frontPage = buildFrontPage(items, topHotspots[0]);
-  const editorialItems = buildEditorialItems(items);
+  const selectedBriefs = articleBriefs.length > 0 ? articleBriefs : [];
+  const editorialItems = selectedBriefs.length > 0 ? buildEditorialItemsFromBriefs(selectedBriefs) : buildEditorialItems(items);
   const themeBriefs = topHotspots.slice(0, 5).map((hotspot) => buildThemeBrief(hotspot, items));
 
   const deepDives = topHotspots.slice(0, 3).map((hotspot) => ({
@@ -26,6 +27,7 @@ export function analyzeInsights(items: InsightItem[], generatedAt = new Date().t
     generatedAt,
     frontPage,
     editorialItems,
+    articleBriefs: selectedBriefs.length > 0 ? selectedBriefs : buildArticleBriefsFromEditorial(items, editorialItems),
     topHotspots,
     themeBriefs,
     deepDives,
@@ -42,9 +44,37 @@ export function analyzeInsights(items: InsightItem[], generatedAt = new Date().t
   };
 }
 
+function buildEditorialItemsFromBriefs(briefs: ArticleBrief[]): Analysis["editorialItems"] {
+  return briefs.slice(0, 8).map((brief) => ({
+    title: brief.titleZh,
+    summary: brief.whatHappened,
+    interpretation: brief.whyItMatters,
+    tags: brief.tags,
+    relatedItemIds: [brief.id]
+  }));
+}
+
+function buildArticleBriefsFromEditorial(items: InsightItem[], editorialItems: Analysis["editorialItems"]): ArticleBrief[] {
+  return editorialItems.map((editorial) => {
+    const item = items.find((candidate) => candidate.id === editorial.relatedItemIds[0]) ?? items[0];
+    return {
+      id: item.id,
+      titleZh: editorial.title,
+      sourceTitle: item.title,
+      sourceName: item.source.name,
+      url: item.source.url,
+      publishedAt: item.publishedAt,
+      tags: editorial.tags,
+      whatHappened: editorial.summary,
+      background: stripPrefix(item.summary),
+      whyItMatters: editorial.interpretation
+    };
+  });
+}
+
 function buildEditorialItems(items: InsightItem[]): Analysis["editorialItems"] {
   return rankEditorialItems(items).slice(0, 8).map((item) => ({
-    title: item.title,
+    title: buildChineseEditorialTitle(item),
     summary: buildEditorialSummary(item),
     interpretation: buildEditorialInterpretation(item),
     tags: [
@@ -65,8 +95,7 @@ function rankEditorialItems(items: InsightItem[]): InsightItem[] {
 }
 
 function buildEditorialSummary(item: InsightItem): string {
-  const content = stripPrefix(item.summary);
-  return `${describeNewsItem(item)} ${content} 这条新闻的直接信息是：${item.keyFacts.slice(0, 2).join("；")}。`;
+  return `${describeNewsItem(item)} 从结构化信息看，这条新闻主要涉及${themeMeaning(item.category)}，事件性质偏向${translateEventType(item.eventType)}。它值得放进今日重点，是因为它不只是单条消息，而是反映了当前 AI 行业在能力释放、商业化和治理边界之间的拉扯。`;
 }
 
 function buildEditorialInterpretation(item: InsightItem): string {
@@ -186,6 +215,29 @@ function describeNewsItem(item: InsightItem): string {
   const entities = collectUnique(item.entities.map((entity) => entity.name)).slice(0, 3).join("、") || "相关机构";
   const action = categoryAction(item);
   return `${entities}${action}`;
+}
+
+function buildChineseEditorialTitle(item: InsightItem): string {
+  const entities = collectUnique(item.entities.map((entity) => entity.name)).slice(0, 2).join("、");
+  const subject = entities || sourceLabel(item.source.name);
+  const titles = {
+    model: `${subject}释放模型能力新信号`,
+    product: `${subject}推进 AI 产品化落地`,
+    research: `${subject}相关研究影响后续路线`,
+    policy: `${subject}相关治理议题升温`,
+    funding: `${subject}相关资本与上市预期继续发酵`,
+    security: `${subject}相关安全议题进入高关注区`,
+    infrastructure: `${subject}相关算力与基础设施动作值得关注`,
+    application: `${subject}推动 AI 应用进入业务流程`
+  } satisfies Record<InsightItem["category"], string>;
+  return titles[item.category];
+}
+
+function sourceLabel(sourceName: string): string {
+  return sourceName
+    .replace(/^www\./, "")
+    .replace(/\.(com|org|net|io|ai|au|uz)$/i, "")
+    .replace(/[-.]/g, " ");
 }
 
 function translateCategory(category: InsightItem["category"]): string {

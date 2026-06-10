@@ -3,8 +3,8 @@
   "stages": [
     {
       "name": "ingest",
-      "startedAt": "2026-06-10T02:40:13.078Z",
-      "completedAt": "2026-06-10T02:40:13.081Z",
+      "startedAt": "2026-06-10T02:50:06.766Z",
+      "completedAt": "2026-06-10T02:50:06.769Z",
       "durationMs": 3,
       "inputCount": 0,
       "outputCount": 12,
@@ -13,8 +13,8 @@
     },
     {
       "name": "normalize",
-      "startedAt": "2026-06-10T02:40:13.081Z",
-      "completedAt": "2026-06-10T02:40:13.083Z",
+      "startedAt": "2026-06-10T02:50:06.769Z",
+      "completedAt": "2026-06-10T02:50:06.771Z",
       "durationMs": 2,
       "inputCount": 12,
       "outputCount": 12,
@@ -23,8 +23,8 @@
     },
     {
       "name": "extract",
-      "startedAt": "2026-06-10T02:40:13.083Z",
-      "completedAt": "2026-06-10T02:40:13.088Z",
+      "startedAt": "2026-06-10T02:50:06.772Z",
+      "completedAt": "2026-06-10T02:50:06.777Z",
       "durationMs": 5,
       "inputCount": 12,
       "outputCount": 12,
@@ -33,8 +33,8 @@
     },
     {
       "name": "validate",
-      "startedAt": "2026-06-10T02:40:13.088Z",
-      "completedAt": "2026-06-10T02:40:13.090Z",
+      "startedAt": "2026-06-10T02:50:06.777Z",
+      "completedAt": "2026-06-10T02:50:06.779Z",
       "durationMs": 2,
       "inputCount": 12,
       "outputCount": 12,
@@ -42,10 +42,20 @@
       "errors": []
     },
     {
+      "name": "brief",
+      "startedAt": "2026-06-10T02:50:06.779Z",
+      "completedAt": "2026-06-10T02:50:06.779Z",
+      "durationMs": 0,
+      "inputCount": 12,
+      "outputCount": 8,
+      "warnings": [],
+      "errors": []
+    },
+    {
       "name": "analyze",
-      "startedAt": "2026-06-10T02:40:13.090Z",
-      "completedAt": "2026-06-10T02:40:13.093Z",
-      "durationMs": 3,
+      "startedAt": "2026-06-10T02:50:06.779Z",
+      "completedAt": "2026-06-10T02:50:06.781Z",
+      "durationMs": 2,
       "inputCount": 12,
       "outputCount": 5,
       "warnings": [],
@@ -53,8 +63,8 @@
     },
     {
       "name": "render",
-      "startedAt": "2026-06-10T02:40:13.094Z",
-      "completedAt": "2026-06-10T02:40:13.096Z",
+      "startedAt": "2026-06-10T02:50:06.783Z",
+      "completedAt": "2026-06-10T02:50:06.785Z",
       "durationMs": 2,
       "inputCount": 5,
       "outputCount": 2,
