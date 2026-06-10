@@ -86,15 +86,41 @@ export const hotspotSchema = z.object({
   averageImpact: z.number().min(1).max(5)
 });
 
+export const frontPageSchema = z.object({
+  headline: z.string().min(5),
+  lead: z.string().min(30),
+  whyItMatters: z.string().min(20),
+  relatedItemIds: z.array(z.string()).min(1)
+});
+
+export const themeBriefSchema = z.object({
+  title: z.string().min(5),
+  dek: z.string().min(20),
+  story: z.string().min(50),
+  relatedItemIds: z.array(z.string()).min(1)
+});
+
+export const editorialItemSchema = z.object({
+  title: z.string().min(5),
+  summary: z.string().min(40),
+  interpretation: z.string().min(30),
+  tags: z.array(z.string()).min(1),
+  relatedItemIds: z.array(z.string()).min(1)
+});
+
 export const analysisSchema = z.object({
   generatedAt: z.string().datetime(),
+  frontPage: frontPageSchema,
+  editorialItems: z.array(editorialItemSchema).min(1).max(8),
   topHotspots: z.array(hotspotSchema).min(1),
+  themeBriefs: z.array(themeBriefSchema).min(1),
   deepDives: z.array(z.object({
     title: z.string().min(5),
     analysis: z.string().min(30),
     relatedItemIds: z.array(z.string()).min(1)
   })),
   trends: z.array(z.string().min(20)).min(1),
+  closingCommentary: z.string().min(40),
   risks: z.array(z.string().min(10)),
   opportunities: z.array(z.string().min(10)),
   sourceAppendix: z.array(z.object({

@@ -22,7 +22,10 @@ describe("render", () => {
     const analysis = analyzeInsights(insights);
     const markdown = renderMarkdown(analysis, insights, metrics);
 
-    expect(markdown).toContain("## 今日主要热点");
+    expect(markdown).toContain("## 头版头条");
+    expect(markdown).toContain("## 今日重点新闻");
+    expect(markdown).toContain("## 整体评述");
+    expect(markdown).toContain("## 新闻来源内容摘要");
     expect(markdown).toContain("## 趋势判断");
     expect(markdown).toContain("## 可视化展示");
     expect(markdown).toContain("## 来源附录");
@@ -35,6 +38,7 @@ describe("render", () => {
     const html = renderHtml(analysis, insights, metrics);
 
     expect(html).toContain("类别分布");
+    expect(html).toContain("新闻来源内容摘要");
     expect(html).toContain("影响力排行");
     expect(html).toContain("风险态势");
   });

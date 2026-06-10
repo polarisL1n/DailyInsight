@@ -1,0 +1,426 @@
+{
+  "generatedAt": "2026-06-10T02:42:34.828Z",
+  "frontPage": {
+    "headline": "AI 治理与安全监管持续升温",
+    "lead": "今日 AI 舆情的头版主线是「AI 治理与安全监管持续升温」。Anthropic、Google、Claude相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 这条线索反映出 AI 行业正在从单纯的能力竞赛，转向能力发布、部署边界和治理约束并行演进。",
+    "whyItMatters": "它的重要性不只在于单个产品或单家公司，而在于多条报道共同指向同一组问题：更强的模型如何发布、谁来评估风险、企业如何采用，以及监管是否会改变产业节奏。",
+    "relatedItemIds": [
+      "f3131a94e3",
+      "a08a02d62f",
+      "102fd5df6e",
+      "482296bfb6",
+      "e0ea45e675",
+      "6402f0cc4a",
+      "ff90001497",
+      "cbee4a2b68"
+    ]
+  },
+  "editorialItems": [
+    {
+      "title": "Anthropic releases Mythos-class model for public use - iTnews",
+      "summary": "Anthropic、Google、Claude相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 After initially holding back its state-of-the-art large language model (LLM) Claude Mythos Preview from public consumption, artificial intelligence company Anthropic has released a new AI with similar capabilities, in versions with different safeguard layers. 这条新闻的直接信息是：itnews.com.au 于 2026-06-10 发布或报道该信息。；该信息被归类为「政策」，事件类型为「监管」。。",
+      "interpretation": "背后的逻辑是监管正在追赶模型能力扩张，企业需要在创新速度和可解释、可审计的部署之间寻找平衡。",
+      "tags": [
+        "政策",
+        "高风险",
+        "itnews.com.au",
+        "2026-06-10"
+      ],
+      "relatedItemIds": [
+        "a08a02d62f"
+      ]
+    },
+    {
+      "title": "OpenAI responds to White House executive order on AI governance - csoonline.com",
+      "summary": "OpenAI、ChatGPT、US AI Executive Order相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 OpenAI responds to White House executive order on AI governance News Jun 4, 20265 mins ## The company is willing to have its frontier AI models evaluated by federal experts before release, but it wants AI developers, not regulators, to have the final word on … 这条新闻的直接信息是：csoonline.com 于 2026-06-04 发布或报道该信息。；该信息被归类为「融资」，事件类型为「投资」。。",
+      "interpretation": "资本继续进入前沿 AI，说明市场仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。",
+      "tags": [
+        "融资",
+        "高风险",
+        "csoonline.com",
+        "2026-06-04"
+      ],
+      "relatedItemIds": [
+        "f24c2aa346"
+      ]
+    },
+    {
+      "title": "OpenAI and the White House have competing visions for regulating artificial intelligence - Mashable",
+      "summary": "OpenAI、Anthropic、Google相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 OpenAI and the White House have competing visions for regulating artificial intelligence In a recently released policy paper entitled \"Democratic Governance of Frontier AI: A blueprint for a federal framework\"),\" OpenAI put forward its vision of AI regulation… 这条新闻的直接信息是：mashable.com 于 2026-06-06 发布或报道该信息。；该信息被归类为「政策」，事件类型为「监管」。。",
+      "interpretation": "背后的逻辑是监管正在追赶模型能力扩张，企业需要在创新速度和可解释、可审计的部署之间寻找平衡。",
+      "tags": [
+        "政策",
+        "高风险",
+        "mashable.com",
+        "2026-06-06"
+      ],
+      "relatedItemIds": [
+        "6402f0cc4a"
+      ]
+    },
+    {
+      "title": "Illinois’ Landmark AI Law Sets a New Standard for Oversight - govtech.com",
+      "summary": "govtech.com相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 Senate Bill 315, which passed with broad support in the legislature and now awaits the governor’s signature, mandates annual independent third-party audits of frontier AI models’ safety practices. 这条新闻的直接信息是：govtech.com 于 2026-06-09 发布或报道该信息。；该信息被归类为「融资」，事件类型为「投资」。。",
+      "interpretation": "资本继续进入前沿 AI，说明市场仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。",
+      "tags": [
+        "融资",
+        "高风险",
+        "govtech.com",
+        "2026-06-09"
+      ],
+      "relatedItemIds": [
+        "ccb0128f96"
+      ]
+    },
+    {
+      "title": "Trump Signs Voluntary AI Model Review Executive Order - Let's Data Science",
+      "summary": "Anthropic、US AI Executive Order相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Trump Signs Voluntary AI Model Review Executive Order | 7.2 Relevance Score Photo: assets.realclear.com · rights & takedowns President Donald Trump signed an executive order on June 2 titled \"Promoting Advanced Artificial Intelligence Innovation and Security,… 这条新闻的直接信息是：letsdatascience.com 于 2026-06-04 发布或报道该信息。；该信息被归类为「政策」，事件类型为「监管」。。",
+      "interpretation": "背后的逻辑是监管正在追赶模型能力扩张，企业需要在创新速度和可解释、可审计的部署之间寻找平衡。",
+      "tags": [
+        "政策",
+        "高风险",
+        "letsdatascience.com",
+        "2026-06-04"
+      ],
+      "relatedItemIds": [
+        "ff90001497"
+      ]
+    },
+    {
+      "title": "From AI Chaos To Confidence: The Governance Flywheel Executives Need - Forbes",
+      "summary": "forbes.com相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 From AI Chaos To Confidence: The Governance Flywheel Executives Need ByGerald J. 这条新闻的直接信息是：forbes.com 于 2026-06-08 发布或报道该信息。；该信息被归类为「政策」，事件类型为「监管」。。",
+      "interpretation": "背后的逻辑是监管正在追赶模型能力扩张，企业需要在创新速度和可解释、可审计的部署之间寻找平衡。",
+      "tags": [
+        "政策",
+        "高风险",
+        "forbes.com",
+        "2026-06-08"
+      ],
+      "relatedItemIds": [
+        "cbee4a2b68"
+      ]
+    },
+    {
+      "title": "OpenAI Introduces Lockdown Mode to Protect Against Cyberattacks - Zamin.uz",
+      "summary": "OpenAI、Google、ChatGPT围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 OpenAI Introduces Lockdown Mode to Protect Against Cyberattacks ·7·Technology OpenAI has announced a new Lockdown Mode feature for ChatGPT users. 这条新闻的直接信息是：zamin.uz 于 2026-06-06 发布或报道该信息。；该信息被归类为「模型」，事件类型为「发布」。。",
+      "interpretation": "值得注意的是，模型能力提升本身已经不是唯一看点，真正需要观察的是它会如何改变开发者工具、企业流程和安全边界。",
+      "tags": [
+        "模型",
+        "高风险",
+        "zamin.uz",
+        "2026-06-06"
+      ],
+      "relatedItemIds": [
+        "90b65162fd"
+      ]
+    },
+    {
+      "title": "AI: Kudos to 3 AI Arbiters on ‘Against the Grain’ Calls. ARD #91 - AI: Reset to Zero",
+      "summary": "michaelparekh.substack.com相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 (1) S&P Holds the Line on SpaceX/xAI Early Index Inclusion **Bloomberg** had it — **“SpaceX, other mega IPOs denied fast index entry by S&P”** — no waiver of the typical year of public-market seasoning, despite the pressure ahead of the IPO. 这条新闻的直接信息是：michaelparekh.substack.com 于 2026-06-05 发布或报道该信息。；该信息被归类为「融资」，事件类型为「投资」。。",
+      "interpretation": "资本继续进入前沿 AI，说明市场仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。",
+      "tags": [
+        "融资",
+        "中风险",
+        "michaelparekh.substack.com",
+        "2026-06-05"
+      ],
+      "relatedItemIds": [
+        "ffb80f0197"
+      ]
+    }
+  ],
+  "topHotspots": [
+    {
+      "theme": "AI 治理与安全监管持续升温",
+      "summary": "AI 治理与安全监管持续升温是今日样本中的一个重要主题，相关报道集中呈现了监管、安全评估和治理框架的集中讨论。",
+      "relatedItemIds": [
+        "f3131a94e3",
+        "a08a02d62f",
+        "102fd5df6e",
+        "482296bfb6",
+        "e0ea45e675",
+        "6402f0cc4a",
+        "ff90001497",
+        "cbee4a2b68"
+      ],
+      "averageImpact": 4.5
+    },
+    {
+      "theme": "资本市场继续押注前沿 AI 规模化",
+      "summary": "资本市场继续押注前沿 AI 规模化是今日样本中的一个重要主题，相关报道集中呈现了资本、估值和上市预期对 AI 竞争的推动。",
+      "relatedItemIds": [
+        "45ea4b7527",
+        "5bddd55145",
+        "f24c2aa346",
+        "a97a4704d8",
+        "ccb0128f96",
+        "ffb80f0197"
+      ],
+      "averageImpact": 4.33
+    },
+    {
+      "theme": "前沿模型与智能体能力竞争加速",
+      "summary": "前沿模型与智能体能力竞争加速是今日样本中的一个重要主题，相关报道集中呈现了前沿模型发布、能力提升和智能体化竞争。",
+      "relatedItemIds": [
+        "48b97ac08d",
+        "90b65162fd"
+      ],
+      "averageImpact": 4.5
+    },
+    {
+      "theme": "算力基础设施成为战略杠杆",
+      "summary": "算力基础设施成为战略杠杆是今日样本中的一个重要主题，相关报道集中呈现了算力、平台和关键基础设施的重要性上升。",
+      "relatedItemIds": [
+        "65f9dedfb8",
+        "9054880b33"
+      ],
+      "averageImpact": 3.5
+    },
+    {
+      "theme": "AI 正在进入企业级产品界面",
+      "summary": "AI 正在进入企业级产品界面是今日样本中的一个重要主题，相关报道集中呈现了AI 从能力展示走向产品化和企业工作流。",
+      "relatedItemIds": [
+        "c6ffaf80fc",
+        "b163c60d89"
+      ],
+      "averageImpact": 2.5
+    }
+  ],
+  "themeBriefs": [
+    {
+      "title": "AI 治理与安全监管持续升温",
+      "dek": "本版块围绕 Anthropic、Google、Claude 的近期动作展开，概括 8 条相关新闻的共同指向。",
+      "story": "Anthropic、Google、Claude相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Anthropic、Claude相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 OpenAI、Anthropic、Google相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Anthropic、US AI Executive Order相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 另外还有 4 条相关新闻提供了补充信号。综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。",
+      "relatedItemIds": [
+        "f3131a94e3",
+        "a08a02d62f",
+        "102fd5df6e",
+        "482296bfb6",
+        "e0ea45e675",
+        "6402f0cc4a",
+        "ff90001497",
+        "cbee4a2b68"
+      ]
+    },
+    {
+      "title": "资本市场继续押注前沿 AI 规模化",
+      "dek": "本版块围绕 OpenAI、ChatGPT、US AI Executive Order 的近期动作展开，概括 6 条相关新闻的共同指向。",
+      "story": "OpenAI、ChatGPT、US AI Executive Order相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 govtech.com相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 michaelparekh.substack.com相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 Anthropic、Claude相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 另外还有 2 条相关新闻提供了补充信号。综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。",
+      "relatedItemIds": [
+        "45ea4b7527",
+        "5bddd55145",
+        "f24c2aa346",
+        "a97a4704d8",
+        "ccb0128f96",
+        "ffb80f0197"
+      ]
+    },
+    {
+      "title": "前沿模型与智能体能力竞争加速",
+      "dek": "本版块围绕 OpenAI、Google、ChatGPT 的近期动作展开，概括 2 条相关新闻的共同指向。",
+      "story": "OpenAI、Google、ChatGPT围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 Anthropic、Claude围绕模型能力和智能体能力释放新信号，事件类型偏向研究。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。",
+      "relatedItemIds": [
+        "48b97ac08d",
+        "90b65162fd"
+      ]
+    },
+    {
+      "title": "算力基础设施成为战略杠杆",
+      "dek": "本版块围绕 securityweek.com、Anthropic、Google 的近期动作展开，概括 2 条相关新闻的共同指向。",
+      "story": "securityweek.com相关动作集中在算力、关键基础设施和大规模部署能力建设上。 Anthropic、Google相关动作集中在算力、关键基础设施和大规模部署能力建设上。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。",
+      "relatedItemIds": [
+        "65f9dedfb8",
+        "9054880b33"
+      ]
+    },
+    {
+      "title": "AI 正在进入企业级产品界面",
+      "dek": "本版块围绕 Anthropic 的近期动作展开，概括 2 条相关新闻的共同指向。",
+      "story": "Anthropic正在把 AI 能力推进到更具体的产品和企业使用场景中。 Anthropic正在把 AI 能力推进到更具体的产品和企业使用场景中。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。",
+      "relatedItemIds": [
+        "c6ffaf80fc",
+        "b163c60d89"
+      ]
+    }
+  ],
+  "deepDives": [
+    {
+      "title": "AI 治理与安全监管持续升温",
+      "analysis": "Anthropic、Google、Claude相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Anthropic、Claude相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 OpenAI、Anthropic、Google相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 这些报道放在一起看，说明该主题已经进入需要持续跟踪的阶段：短期看影响产品发布和企业采用，中期看可能改变监管沟通、安全评估和资本预期。",
+      "relatedItemIds": [
+        "f3131a94e3",
+        "a08a02d62f",
+        "102fd5df6e",
+        "482296bfb6",
+        "e0ea45e675",
+        "6402f0cc4a",
+        "ff90001497",
+        "cbee4a2b68"
+      ]
+    },
+    {
+      "title": "资本市场继续押注前沿 AI 规模化",
+      "analysis": "OpenAI、ChatGPT、US AI Executive Order相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 govtech.com相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 michaelparekh.substack.com相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 这些报道放在一起看，说明该主题已经进入需要持续跟踪的阶段：短期看影响产品发布和企业采用，中期看可能改变监管沟通、安全评估和资本预期。",
+      "relatedItemIds": [
+        "45ea4b7527",
+        "5bddd55145",
+        "f24c2aa346",
+        "a97a4704d8",
+        "ccb0128f96",
+        "ffb80f0197"
+      ]
+    },
+    {
+      "title": "前沿模型与智能体能力竞争加速",
+      "analysis": "OpenAI、Google、ChatGPT围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 Anthropic、Claude围绕模型能力和智能体能力释放新信号，事件类型偏向研究。 这些报道放在一起看，说明该主题已经进入需要持续跟踪的阶段：短期看影响产品发布和企业采用，中期看可能改变监管沟通、安全评估和资本预期。",
+      "relatedItemIds": [
+        "48b97ac08d",
+        "90b65162fd"
+      ]
+    }
+  ],
+  "trends": [
+    "今日 AI 新闻不是单一技术发布驱动，而是由 5 条主题线索共同构成：模型能力、治理安全、企业采用和资本预期互相交织。",
+    "治理与安全议题明显升温，说明前沿模型发布正在从“能不能做”转向“如何安全发布、谁来验证、部署边界在哪里”。",
+    "14 条记录涉及较高风险，主要集中在高级模型能力外溢、网络安全、关键基础设施和监管边界。",
+    "企业落地、代码智能体、部署控制和中英文技术社区讨论，是当前 AI 应用侧的连续信号。"
+  ],
+  "closingCommentary": "整体来看，今天最值得关注的是「AI 治理与安全监管持续升温」。这些新闻共同说明，AI 行业正在进入一个更克制但更复杂的阶段：能力仍在推进，但每一次推进都会同时触发安全、监管、资本和企业采用的问题。相比单条新闻本身，更重要的是 14 条高风险信号背后的共同趋势，也就是前沿 AI 正在从技术竞赛变成系统工程和社会治理问题。",
+  "risks": [
+    "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+    "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+    "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。",
+    "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。",
+    "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+  ],
+  "opportunities": [
+    "产品集成能把 AI 能力转化为更可复制的企业采用路径。",
+    "关注 apnews.com 的团队可将该信号用于产品、技术或风险路线规划。",
+    "资本流入可能加速算力、人才和商业化扩张。",
+    "关注 washingtonpost.com 的团队可将该信号用于产品、技术或风险路线规划。",
+    "更清晰的政策框架有助于降低负责任部署的不确定性。",
+    "关注 axios.com 的团队可将该信号用于产品、技术或风险路线规划。"
+  ],
+  "sourceAppendix": [
+    {
+      "id": "c6ffaf80fc",
+      "title": "Anthropic urges a way to pause AI development as risks grow with the tech advances - AP News",
+      "sourceName": "apnews.com",
+      "url": "https://apnews.com/article/anthropic-artificial-intelligence-ai-938c99158e5953601cf3322f1cec12af"
+    },
+    {
+      "id": "45ea4b7527",
+      "title": "AI companies are barreling toward huge Wall Street debuts. A look at the biggest players - The Washington Post",
+      "sourceName": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/business/2026/06/04/ai-artificial-intelligence-ipo-openai-spacex-anthropic/a814756a-5fca-11f1-9c46-d6211372eede_story.html"
+    },
+    {
+      "id": "f3131a94e3",
+      "title": "Anthropic releases first Mythos-level model for general use - Axios",
+      "sourceName": "axios.com",
+      "url": "https://www.axios.com/2026/06/09/anthropic-mythos-class-safeguards"
+    },
+    {
+      "id": "a08a02d62f",
+      "title": "Anthropic releases Mythos-class model for public use - iTnews",
+      "sourceName": "itnews.com.au",
+      "url": "https://www.itnews.com.au/news/anthropic-releases-mythos-class-model-for-public-use-626507?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed"
+    },
+    {
+      "id": "48b97ac08d",
+      "title": "Anthropic issues AI ‘self-improvement without human intervention' caution, calls for global slowdown in development | World News - Hindustan Times",
+      "sourceName": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/anthropic-issues-ai-self-improvement-without-human-intervention-caution-calls-for-global-slowdown-in-development-101780729261046.html"
+    },
+    {
+      "id": "b163c60d89",
+      "title": "Anthropic sounds alarm on self-improving AI, says world should be ready to hit the brakes - Firstpost",
+      "sourceName": "firstpost.com",
+      "url": "https://www.firstpost.com/tech/anthropic-sounds-alarm-on-self-improving-ai-says-world-should-be-ready-to-hit-the-brakes-14019039.html"
+    },
+    {
+      "id": "102fd5df6e",
+      "title": "Anthropic Admitted Claude Is Close To Self-Improvement — Here’s What That Means - Dallas Express",
+      "sourceName": "dallasexpress.com",
+      "url": "https://dallasexpress.com/business-markets/anthropic-admitted-claude-is-close-to-self-improvement-heres-what-that-means/"
+    },
+    {
+      "id": "5bddd55145",
+      "title": "Anthropic President Daniela Amodei was asked about tokenmaxxing. Here's what she said. - Business Insider",
+      "sourceName": "businessinsider.com",
+      "url": "https://www.businessinsider.com/anthropic-president-daniela-amodei-tokenmaxxing-ai-coding-claude-code-2026-6"
+    },
+    {
+      "id": "f24c2aa346",
+      "title": "OpenAI responds to White House executive order on AI governance - csoonline.com",
+      "sourceName": "csoonline.com",
+      "url": "https://www.csoonline.com/article/4181294/openai-responds-to-white-house-executive-order-on-ai-governance.html"
+    },
+    {
+      "id": "65f9dedfb8",
+      "title": "Anthropic's Project Glasswing expands membership, extends remit - Telecoms",
+      "sourceName": "telecoms.com",
+      "url": "https://www.telecoms.com/ai/anthropic-s-project-glasswing-expands-membership-extends-remit"
+    },
+    {
+      "id": "a97a4704d8",
+      "title": "Anthropic Sounds Alarm on AI's Self-Improving Capabilities - Devdiscourse",
+      "sourceName": "devdiscourse.com",
+      "url": "https://www.devdiscourse.com/article/business/3930560-anthropic-sounds-alarm-on-ais-self-improving-capabilities"
+    },
+    {
+      "id": "482296bfb6",
+      "title": "AI Dangers Demand Cautious Policy Response, House Subcommittee Told (Jun 4, 2026) - VitalLaw.com",
+      "sourceName": "vitallaw.com",
+      "url": "https://www.vitallaw.com/news/ai-dangers-demand-cautious-policy-response-house-subcommittee-told/cspd012c9a23458e974580a8b148380fc36b17"
+    },
+    {
+      "id": "e0ea45e675",
+      "title": "The Mythos Race: Trump’s New EO and Glasswing’s Expansion - govtech.com",
+      "sourceName": "govtech.com",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/the-mythos-race-trumps-new-eo-and-glasswings-expansion"
+    },
+    {
+      "id": "6402f0cc4a",
+      "title": "OpenAI and the White House have competing visions for regulating artificial intelligence - Mashable",
+      "sourceName": "mashable.com",
+      "url": "https://mashable.com/tech/openai-clashes-with-washington-over-ai-regulation"
+    },
+    {
+      "id": "ccb0128f96",
+      "title": "Illinois’ Landmark AI Law Sets a New Standard for Oversight - govtech.com",
+      "sourceName": "govtech.com",
+      "url": "https://www.govtech.com/artificial-intelligence/illinois-landmark-ai-law-sets-a-new-standard-for-oversight"
+    },
+    {
+      "id": "ff90001497",
+      "title": "Trump Signs Voluntary AI Model Review Executive Order - Let's Data Science",
+      "sourceName": "letsdatascience.com",
+      "url": "https://letsdatascience.com/news/trump-signs-voluntary-ai-model-review-executive-order-25c049ac"
+    },
+    {
+      "id": "9054880b33",
+      "title": "Security of 100 AI Agents Tested and Ranked – What You Need to Know - SecurityWeek",
+      "sourceName": "securityweek.com",
+      "url": "https://www.securityweek.com/security-of-100-ai-agents-tested-and-ranked-what-you-need-to-know/amp/"
+    },
+    {
+      "id": "cbee4a2b68",
+      "title": "From AI Chaos To Confidence: The Governance Flywheel Executives Need - Forbes",
+      "sourceName": "forbes.com",
+      "url": "https://www.forbes.com/sites/geraldleonard/2026/06/08/from-ai-chaos-to-confidence-the-governance-flywheel-executives-need/"
+    },
+    {
+      "id": "ffb80f0197",
+      "title": "AI: Kudos to 3 AI Arbiters on ‘Against the Grain’ Calls. ARD #91 - AI: Reset to Zero",
+      "sourceName": "michaelparekh.substack.com",
+      "url": "https://michaelparekh.substack.com/p/ai-kudos-to-3-ai-arbiters-on-against"
+    },
+    {
+      "id": "90b65162fd",
+      "title": "OpenAI Introduces Lockdown Mode to Protect Against Cyberattacks - Zamin.uz",
+      "sourceName": "zamin.uz",
+      "url": "https://zamin.uz/en/technology/205735-openai-introduces-lockdown-mode-to-protect-against-cyberattacks.html"
+    }
+  ]
+}

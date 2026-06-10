@@ -1,0 +1,942 @@
+[
+  {
+    "id": "c6ffaf80fc",
+    "title": "Anthropic urges a way to pause AI development as risks grow with the tech advances - AP News",
+    "source": {
+      "name": "apnews.com",
+      "type": "media",
+      "url": "https://apnews.com/article/anthropic-artificial-intelligence-ai-938c99158e5953601cf3322f1cec12af"
+    },
+    "publishedAt": "2026-06-05T00:00:00.000Z",
+    "language": "en",
+    "category": "product",
+    "eventType": "governance",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      }
+    ],
+    "summary": "apnews.com 发布的信息被归类为「产品 / 治理」。核心内容：Anthropic urges industry coordination as AI risks grow with tech advances | AP News ns",
+    "keyFacts": [
+      "apnews.com 于 2026-06-05 发布或报道该信息。",
+      "该信息被归类为「产品」，事件类型为「治理」。",
+      "新闻正文要点：Anthropic urges industry coordination as AI risks grow with tech advances | AP News ns"
+    ],
+    "impactScore": 2,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "产品集成能把 AI 能力转化为更可复制的企业采用路径。",
+      "关注 apnews.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "apnews.com",
+        "url": "https://apnews.com/article/anthropic-artificial-intelligence-ai-938c99158e5953601cf3322f1cec12af",
+        "quote": "Anthropic urges industry coordination as AI risks grow with tech advances | AP News <html> <head><meta charset=\"utf-8\"></meta> <title>ns</title> </head> <body></body></html> [![AP Logo](https://assets.apnews.com/19/66/bc"
+      }
+    ]
+  },
+  {
+    "id": "45ea4b7527",
+    "title": "AI companies are barreling toward huge Wall Street debuts. A look at the biggest players - The Washington Post",
+    "source": {
+      "name": "washingtonpost.com",
+      "type": "media",
+      "url": "https://www.washingtonpost.com/business/2026/06/04/ai-artificial-intelligence-ipo-openai-spacex-anthropic/a814756a-5fca-11f1-9c46-d6211372eede_story.html"
+    },
+    "publishedAt": "2026-06-04T00:00:00.000Z",
+    "language": "en",
+    "category": "funding",
+    "eventType": "investment",
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company"
+      },
+      {
+        "name": "Anthropic",
+        "type": "company"
+      }
+    ],
+    "summary": "washingtonpost.com 发布的信息被归类为「融资 / 投资」。核心内容：A look at the biggest players Some of the leading artificial intelligence companies are moving toward initial public offerings this year at eye-popping valuations FILE - Elon Musk departs after a welcome ceremony with President Donald Trump and China’s Presid…",
+    "keyFacts": [
+      "washingtonpost.com 于 2026-06-04 发布或报道该信息。",
+      "该信息被归类为「融资」，事件类型为「投资」。",
+      "新闻正文要点：A look at the biggest players Some of the leading artificial intelligence companies are moving toward initial public offerings this year at eye-popping valuations FILE - Elon Musk departs after a welcome ceremony with President Donald Trump and China’s Presid…"
+    ],
+    "impactScore": 3,
+    "sentiment": "positive",
+    "riskLevel": "medium",
+    "opportunities": [
+      "资本流入可能加速算力、人才和商业化扩张。",
+      "关注 washingtonpost.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "washingtonpost.com",
+        "url": "https://www.washingtonpost.com/business/2026/06/04/ai-artificial-intelligence-ipo-openai-spacex-anthropic/a814756a-5fca-11f1-9c46-d6211372eede_story.html",
+        "quote": "Democracy Dies in Darkness # AI companies are barreling toward huge Wall Street debuts. A look at the biggest players Some of the leading artificial intelligence companies are moving toward initial public offerings this "
+      }
+    ]
+  },
+  {
+    "id": "f3131a94e3",
+    "title": "Anthropic releases first Mythos-level model for general use - Axios",
+    "source": {
+      "name": "axios.com",
+      "type": "aggregator",
+      "url": "https://www.axios.com/2026/06/09/anthropic-mythos-class-safeguards"
+    },
+    "publishedAt": "2026-06-09T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "partnership",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Google",
+        "type": "company"
+      },
+      {
+        "name": "Claude",
+        "type": "product"
+      }
+    ],
+    "summary": "axios.com 发布的信息被归类为「政策 / 合作」。核心内容：Anthropic releases Mythos-level model for general use * Madison Mills, * Sam Sabin * email (opens in new window) * sms (opens in new window) * facebook (opens in new window) twitter (opens in new window) linkedin (opens in new window) bluesky (opens in new wi…",
+    "keyFacts": [
+      "axios.com 于 2026-06-09 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「合作」。",
+      "新闻正文要点：Anthropic releases Mythos-level model for general use * Madison Mills, * Sam Sabin * email (opens in new window) * sms (opens in new window) * facebook (opens in new window) twitter (opens in new window) linkedin (opens in new window) bluesky (opens in new wi…"
+    ],
+    "impactScore": 4,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 axios.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "axios.com",
+        "url": "https://www.axios.com/2026/06/09/anthropic-mythos-class-safeguards",
+        "quote": "# Anthropic releases Claude Mythos-level model Manage your tracker preferences We use cookies and similar tracking technologies to remember preferences, analyze traffic, and deliver ads. Using some kinds of trackers (lik"
+      }
+    ]
+  },
+  {
+    "id": "a08a02d62f",
+    "title": "Anthropic releases Mythos-class model for public use - iTnews",
+    "source": {
+      "name": "itnews.com.au",
+      "type": "aggregator",
+      "url": "https://www.itnews.com.au/news/anthropic-releases-mythos-class-model-for-public-use-626507?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed"
+    },
+    "publishedAt": "2026-06-10T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Google",
+        "type": "company"
+      },
+      {
+        "name": "Claude",
+        "type": "product"
+      },
+      {
+        "name": "Claude Opus",
+        "type": "model"
+      }
+    ],
+    "summary": "itnews.com.au 发布的信息被归类为「政策 / 监管」。核心内容：After initially holding back its state-of-the-art large language model (LLM) Claude Mythos Preview from public consumption, artificial intelligence company Anthropic has released a new AI with similar capabilities, in versions with different safeguard layers.",
+    "keyFacts": [
+      "itnews.com.au 于 2026-06-10 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：After initially holding back its state-of-the-art large language model (LLM) Claude Mythos Preview from public consumption, artificial intelligence company Anthropic has released a new AI with similar capabilities, in versions with different safeguard layers."
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 itnews.com.au 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "itnews.com.au",
+        "url": "https://www.itnews.com.au/news/anthropic-releases-mythos-class-model-for-public-use-626507?utm_source=feed&utm_medium=rss&utm_campaign=iTnews+Security+feed",
+        "quote": "[Latest News](/news) [## Anthropic releases Mythos-class model for public use](/news/anthropic-releases-mythos-class-model-for-public-use-626507) [## Stockland builds AI assistant as a bridge into SAP](/news/stockland-bu"
+      }
+    ]
+  },
+  {
+    "id": "48b97ac08d",
+    "title": "Anthropic issues AI ‘self-improvement without human intervention' caution, calls for global slowdown in development | World News - Hindustan Times",
+    "source": {
+      "name": "hindustantimes.com",
+      "type": "aggregator",
+      "url": "https://www.hindustantimes.com/world-news/anthropic-issues-ai-self-improvement-without-human-intervention-caution-calls-for-global-slowdown-in-development-101780729261046.html"
+    },
+    "publishedAt": "2026-06-06T00:00:00.000Z",
+    "language": "en",
+    "category": "model",
+    "eventType": "research",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Claude",
+        "type": "product"
+      }
+    ],
+    "summary": "hindustantimes.com 发布的信息被归类为「模型 / 研究」。核心内容：The post, written by Marina Favaro, head of the company's internal research institute, and co-founder Jack Clark, said current advances appear to be moving toward “recursive self-improvement” - a stage wher",
+    "keyFacts": [
+      "hindustantimes.com 于 2026-06-06 发布或报道该信息。",
+      "该信息被归类为「模型」，事件类型为「研究」。",
+      "新闻正文要点：The post, written by Marina Favaro, head of the company's internal research institute, and co-founder Jack Clark, said current advances appear to be moving toward “recursive self-improvement” - a stage wher"
+    ],
+    "impactScore": 4,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "模型能力提升有机会扩展代码、智能体和专业工作流等高价值场景。",
+      "关注 hindustantimes.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "hindustantimes.com",
+        "url": "https://www.hindustantimes.com/world-news/anthropic-issues-ai-self-improvement-without-human-intervention-caution-calls-for-global-slowdown-in-development-101780729261046.html",
+        "quote": "![Comscore tracker]() ![](https://sb.scorecardresearch.com/p?c1=2&c2=6035286&cv=3.6.0&cj=1) ![Hindustan Times News](https://www.hindustantimes.com/static-content/1y/ht/ht_100_logoblack@2x.png) ![epaper](https://www.hindu"
+      }
+    ]
+  },
+  {
+    "id": "b163c60d89",
+    "title": "Anthropic sounds alarm on self-improving AI, says world should be ready to hit the brakes - Firstpost",
+    "source": {
+      "name": "firstpost.com",
+      "type": "aggregator",
+      "url": "https://www.firstpost.com/tech/anthropic-sounds-alarm-on-self-improving-ai-says-world-should-be-ready-to-hit-the-brakes-14019039.html"
+    },
+    "publishedAt": "2026-06-05T00:00:00.000Z",
+    "language": "en",
+    "category": "product",
+    "eventType": "adoption",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      }
+    ],
+    "summary": "firstpost.com 发布的信息被归类为「产品 / 采用」。核心内容：Events * IPL 2026 * Raisina Dialogue 2026 * Putin in India * Independence Day * Firstpost Defence Summit * Budget 2025 * Bihar Election * Delhi Elections 2025 * Champions Trophy * West Asia war updates * Delhi fire * Israel Lebanon truce",
+    "keyFacts": [
+      "firstpost.com 于 2026-06-05 发布或报道该信息。",
+      "该信息被归类为「产品」，事件类型为「采用」。",
+      "新闻正文要点：Events * IPL 2026 * Raisina Dialogue 2026 * Putin in India * Independence Day * Firstpost Defence Summit * Budget 2025 * Bihar Election * Delhi Elections 2025 * Champions Trophy * West Asia war updates * Delhi fire * Israel Lebanon truce"
+    ],
+    "impactScore": 3,
+    "sentiment": "positive",
+    "riskLevel": "low",
+    "opportunities": [
+      "产品集成能把 AI 能力转化为更可复制的企业采用路径。",
+      "关注 firstpost.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "firstpost.com",
+        "url": "https://www.firstpost.com/tech/anthropic-sounds-alarm-on-self-improving-ai-says-world-should-be-ready-to-hit-the-brakes-14019039.html",
+        "quote": "[![](https://www.firstpost.com/dlxczavtqcctuei/news18/static/images/fp/firstpost-desktop.png \"Latest News\")](/ \"Latest News\") ![](https://www.firstpost.com/dlxczavtqcctuei/news18/static/images/fp/firstpost-desktop.png) #"
+      }
+    ]
+  },
+  {
+    "id": "102fd5df6e",
+    "title": "Anthropic Admitted Claude Is Close To Self-Improvement — Here’s What That Means - Dallas Express",
+    "source": {
+      "name": "dallasexpress.com",
+      "type": "aggregator",
+      "url": "https://dallasexpress.com/business-markets/anthropic-admitted-claude-is-close-to-self-improvement-heres-what-that-means/"
+    },
+    "publishedAt": "2026-06-06T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Claude",
+        "type": "product"
+      }
+    ],
+    "summary": "dallasexpress.com 发布的信息被归类为「政策 / 监管」。核心内容：* Home * Categories + Dallas + Tarrant/Fort Worth + Metroplex + State + National + Crime + Education + Business + Real Estate + Faith & Family + Future Voices + Health & Science + DX Sports Network + Sports + Opinion + Profiles + Obituaries + Jobs * Special F…",
+    "keyFacts": [
+      "dallasexpress.com 于 2026-06-06 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：* Home * Categories + Dallas + Tarrant/Fort Worth + Metroplex + State + National + Crime + Education + Business + Real Estate + Faith & Family + Future Voices + Health & Science + DX Sports Network + Sports + Opinion + Profiles + Obituaries + Jobs * Special F…"
+    ],
+    "impactScore": 5,
+    "sentiment": "positive",
+    "riskLevel": "low",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 dallasexpress.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「低」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "dallasexpress.com",
+        "url": "https://dallasexpress.com/business-markets/anthropic-admitted-claude-is-close-to-self-improvement-heres-what-that-means/",
+        "quote": "[![Dallas Express](https://dallasexpress.com/wp-content/themes/dallasexpress/imgs/2026-dx-logo-white.png)](https://dallasexpress.com) * [Home](https://dallasexpress.com/) * [Categories](#) + [Dallas](https://dallasexpres"
+      }
+    ]
+  },
+  {
+    "id": "5bddd55145",
+    "title": "Anthropic President Daniela Amodei was asked about tokenmaxxing. Here's what she said. - Business Insider",
+    "source": {
+      "name": "businessinsider.com",
+      "type": "aggregator",
+      "url": "https://www.businessinsider.com/anthropic-president-daniela-amodei-tokenmaxxing-ai-coding-claude-code-2026-6"
+    },
+    "publishedAt": "2026-06-04T00:00:00.000Z",
+    "language": "en",
+    "category": "funding",
+    "eventType": "investment",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Claude",
+        "type": "product"
+      }
+    ],
+    "summary": "businessinsider.com 发布的信息被归类为「融资 / 投资」。核心内容：Anthropic's president weighs in on the tokenmaxxing debate By Stephen Council You're currently following this author!",
+    "keyFacts": [
+      "businessinsider.com 于 2026-06-04 发布或报道该信息。",
+      "该信息被归类为「融资」，事件类型为「投资」。",
+      "新闻正文要点：Anthropic's president weighs in on the tokenmaxxing debate By Stephen Council You're currently following this author!"
+    ],
+    "impactScore": 4,
+    "sentiment": "positive",
+    "riskLevel": "medium",
+    "opportunities": [
+      "资本流入可能加速算力、人才和商业化扩张。",
+      "关注 businessinsider.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "businessinsider.com",
+        "url": "https://www.businessinsider.com/anthropic-president-daniela-amodei-tokenmaxxing-ai-coding-claude-code-2026-6",
+        "quote": "[Subscribe](https://www.businessinsider.com/subscription) [Newsletters](https://www.businessinsider.com/subscription/newsletter) [AI](/artificial-intelligence) # Anthropic's president weighs in on the tokenmaxxing debate"
+      }
+    ]
+  },
+  {
+    "id": "f24c2aa346",
+    "title": "OpenAI responds to White House executive order on AI governance - csoonline.com",
+    "source": {
+      "name": "csoonline.com",
+      "type": "aggregator",
+      "url": "https://www.csoonline.com/article/4181294/openai-responds-to-white-house-executive-order-on-ai-governance.html"
+    },
+    "publishedAt": "2026-06-04T00:00:00.000Z",
+    "language": "en",
+    "category": "funding",
+    "eventType": "investment",
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company"
+      },
+      {
+        "name": "ChatGPT",
+        "type": "product"
+      },
+      {
+        "name": "US AI Executive Order",
+        "type": "policy"
+      }
+    ],
+    "summary": "csoonline.com 发布的信息被归类为「融资 / 投资」。核心内容：OpenAI responds to White House executive order on AI governance News Jun 4, 20265 mins ## The company is willing to have its frontier AI models evaluated by federal experts before release, but it wants AI developers, not regulators, to have the final word on …",
+    "keyFacts": [
+      "csoonline.com 于 2026-06-04 发布或报道该信息。",
+      "该信息被归类为「融资」，事件类型为「投资」。",
+      "新闻正文要点：OpenAI responds to White House executive order on AI governance News Jun 4, 20265 mins ## The company is willing to have its frontier AI models evaluated by federal experts before release, but it wants AI developers, not regulators, to have the final word on …"
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "资本流入可能加速算力、人才和商业化扩张。",
+      "关注 csoonline.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "csoonline.com",
+        "url": "https://www.csoonline.com/article/4181294/openai-responds-to-white-house-executive-order-on-ai-governance.html",
+        "quote": "1. [Analytics](https://www.csoonline.com/analytics/) 2. [Application Security](https://www.csoonline.com/application-security/) 3. [Artificial Intelligence](https://www.csoonline.com/artificial-intelligence/) 4. [Busines"
+      }
+    ]
+  },
+  {
+    "id": "65f9dedfb8",
+    "title": "Anthropic's Project Glasswing expands membership, extends remit - Telecoms",
+    "source": {
+      "name": "telecoms.com",
+      "type": "aggregator",
+      "url": "https://www.telecoms.com/ai/anthropic-s-project-glasswing-expands-membership-extends-remit"
+    },
+    "publishedAt": "2026-06-03T00:00:00.000Z",
+    "language": "en",
+    "category": "infrastructure",
+    "eventType": "research",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Google",
+        "type": "company"
+      }
+    ],
+    "summary": "telecoms.com 发布的信息被归类为「基础设施 / 研究」。核心内容：Recent inWireless See All 5G & 6G Ericsson and Epiroc team up for mining connectivity driveEricsson and Epiroc team up for mining connectivity drive byAndrew Wooden Jun 8, 2026 2 Min Read 5G & 6G Spain given more cash for 6G researchSpain given more cash for …",
+    "keyFacts": [
+      "telecoms.com 于 2026-06-03 发布或报道该信息。",
+      "该信息被归类为「基础设施」，事件类型为「研究」。",
+      "新闻正文要点：Recent inWireless See All 5G & 6G Ericsson and Epiroc team up for mining connectivity driveEricsson and Epiroc team up for mining connectivity drive byAndrew Wooden Jun 8, 2026 2 Min Read 5G & 6G Spain given more cash for 6G researchSpain given more cash for …"
+    ],
+    "impactScore": 3,
+    "sentiment": "neutral",
+    "riskLevel": "medium",
+    "opportunities": [
+      "算力合作有机会改善模型供给能力和训练容量。",
+      "关注 telecoms.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "telecoms.com",
+        "url": "https://www.telecoms.com/ai/anthropic-s-project-glasswing-expands-membership-extends-remit",
+        "quote": "# Anthropic's Project Glasswing expands membership, extends remit [![Image 1: Informa Logo](https://www.telecoms.com/assets/informaLogoCross-SPlaD0EU.png)Informa TechTarget|](https://www.informatechtarget.com/) [Channel "
+      }
+    ]
+  },
+  {
+    "id": "a97a4704d8",
+    "title": "Anthropic Sounds Alarm on AI's Self-Improving Capabilities - Devdiscourse",
+    "source": {
+      "name": "devdiscourse.com",
+      "type": "aggregator",
+      "url": "https://www.devdiscourse.com/article/business/3930560-anthropic-sounds-alarm-on-ais-self-improving-capabilities"
+    },
+    "publishedAt": "2026-06-05T00:00:00.000Z",
+    "language": "en",
+    "category": "funding",
+    "eventType": "investment",
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company"
+      },
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Claude",
+        "type": "product"
+      }
+    ],
+    "summary": "devdiscourse.com 发布的信息被归类为「融资 / 投资」。核心内容：Key Takeaways AI startup Anthropic has raised concerns about the rapid evolution of artificial intelligence, suggesting that the technology is nearing a point where it can design and develop its own successor.",
+    "keyFacts": [
+      "devdiscourse.com 于 2026-06-05 发布或报道该信息。",
+      "该信息被归类为「融资」，事件类型为「投资」。",
+      "新闻正文要点：Key Takeaways AI startup Anthropic has raised concerns about the rapid evolution of artificial intelligence, suggesting that the technology is nearing a point where it can design and develop its own successor."
+    ],
+    "impactScore": 4,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "资本流入可能加速算力、人才和商业化扩张。",
+      "关注 devdiscourse.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "devdiscourse.com",
+        "url": "https://www.devdiscourse.com/article/business/3930560-anthropic-sounds-alarm-on-ais-self-improving-capabilities",
+        "quote": "![](/images/icons/menu_dot.png?width=10&height=20&mode=crop) ![](/images/icons/menu-button.png) ![International Development News](/AdminFiles/Logo/devdiscourse_logo.svg \"Devdiscourse\") # Anthropic Sounds Alarm on AI's Se"
+      }
+    ]
+  },
+  {
+    "id": "482296bfb6",
+    "title": "AI Dangers Demand Cautious Policy Response, House Subcommittee Told (Jun 4, 2026) - VitalLaw.com",
+    "source": {
+      "name": "vitallaw.com",
+      "type": "aggregator",
+      "url": "https://www.vitallaw.com/news/ai-dangers-demand-cautious-policy-response-house-subcommittee-told/cspd012c9a23458e974580a8b148380fc36b17"
+    },
+    "publishedAt": "2026-06-05T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "vitallaw.com",
+        "type": "institution"
+      }
+    ],
+    "summary": "vitallaw.com 发布的信息被归类为「政策 / 监管」。核心内容：| VitalLaw.com VitalLaw® Open prefilters Search * Help Find answers to your questions * Products * Log in Log in to access your subscriptions In depth.",
+    "keyFacts": [
+      "vitallaw.com 于 2026-06-05 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：| VitalLaw.com VitalLaw® Open prefilters Search * Help Find answers to your questions * Products * Log in Log in to access your subscriptions In depth."
+    ],
+    "impactScore": 4,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 vitallaw.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "vitallaw.com",
+        "url": "https://www.vitallaw.com/news/ai-dangers-demand-cautious-policy-response-house-subcommittee-told/cspd012c9a23458e974580a8b148380fc36b17",
+        "quote": "# AI Dangers Demand Cautious Policy... | VitalLaw.com [![Image 1: Go to Wolters Kluwer VitalLaw.com](https://cdn.wolterskluwer.io/wk/fundamentals/2.x.x/logo/assets/small.svg)![Image 2: Go to Wolters Kluwer VitalLaw.com]("
+      }
+    ]
+  },
+  {
+    "id": "e0ea45e675",
+    "title": "The Mythos Race: Trump’s New EO and Glasswing’s Expansion - govtech.com",
+    "source": {
+      "name": "govtech.com",
+      "type": "aggregator",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/the-mythos-race-trumps-new-eo-and-glasswings-expansion"
+    },
+    "publishedAt": "2026-06-07T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "US AI Executive Order",
+        "type": "policy"
+      }
+    ],
+    "summary": "govtech.com 发布的信息被归类为「政策 / 监管」。核心内容：A roundup of headline AI developments from this past week is warranted, as fast-moving decisions from the White House to Anthropic demand immediate attention.",
+    "keyFacts": [
+      "govtech.com 于 2026-06-07 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：A roundup of headline AI developments from this past week is warranted, as fast-moving decisions from the White House to Anthropic demand immediate attention."
+    ],
+    "impactScore": 3,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 govtech.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "govtech.com",
+        "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/the-mythos-race-trumps-new-eo-and-glasswings-expansion",
+        "quote": "[![govtech-logo-rev-no-block.svg](https://erepublic.brightspotcdn.com/20/d5/e584dd854a958e0f516425135f21/govtech-logo-rev-no-block.svg)](/) ✕ ## IE 11 Not Supported For optimal browsing, we recommend Chrome, Firefox or S"
+      }
+    ]
+  },
+  {
+    "id": "6402f0cc4a",
+    "title": "OpenAI and the White House have competing visions for regulating artificial intelligence - Mashable",
+    "source": {
+      "name": "mashable.com",
+      "type": "aggregator",
+      "url": "https://mashable.com/tech/openai-clashes-with-washington-over-ai-regulation"
+    },
+    "publishedAt": "2026-06-06T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company"
+      },
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "Google",
+        "type": "company"
+      },
+      {
+        "name": "US AI Executive Order",
+        "type": "policy"
+      }
+    ],
+    "summary": "mashable.com 发布的信息被归类为「政策 / 监管」。核心内容：OpenAI and the White House have competing visions for regulating artificial intelligence In a recently released policy paper entitled \"Democratic Governance of Frontier AI: A blueprint for a federal framework\"),\" OpenAI put forward its vision of AI regulation…",
+    "keyFacts": [
+      "mashable.com 于 2026-06-06 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：OpenAI and the White House have competing visions for regulating artificial intelligence In a recently released policy paper entitled \"Democratic Governance of Frontier AI: A blueprint for a federal framework\"),\" OpenAI put forward its vision of AI regulation…"
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 mashable.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "mashable.com",
+        "url": "https://mashable.com/tech/openai-clashes-with-washington-over-ai-regulation",
+        "quote": "# OpenAI and the White House have competing visions for regulating artificial intelligence ![Courthouse with binary code inside vector illustration - stock illustration](https://helios-i.mashable.com/imagery/articles/032"
+      }
+    ]
+  },
+  {
+    "id": "ccb0128f96",
+    "title": "Illinois’ Landmark AI Law Sets a New Standard for Oversight - govtech.com",
+    "source": {
+      "name": "govtech.com",
+      "type": "aggregator",
+      "url": "https://www.govtech.com/artificial-intelligence/illinois-landmark-ai-law-sets-a-new-standard-for-oversight"
+    },
+    "publishedAt": "2026-06-09T00:00:00.000Z",
+    "language": "en",
+    "category": "funding",
+    "eventType": "investment",
+    "entities": [
+      {
+        "name": "govtech.com",
+        "type": "institution"
+      }
+    ],
+    "summary": "govtech.com 发布的信息被归类为「融资 / 投资」。核心内容：Senate Bill 315, which passed with broad support in the legislature and now awaits the governor’s signature, mandates annual independent third-party audits of frontier AI models’ safety practices.",
+    "keyFacts": [
+      "govtech.com 于 2026-06-09 发布或报道该信息。",
+      "该信息被归类为「融资」，事件类型为「投资」。",
+      "新闻正文要点：Senate Bill 315, which passed with broad support in the legislature and now awaits the governor’s signature, mandates annual independent third-party audits of frontier AI models’ safety practices."
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "资本流入可能加速算力、人才和商业化扩张。",
+      "关注 govtech.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "govtech.com",
+        "url": "https://www.govtech.com/artificial-intelligence/illinois-landmark-ai-law-sets-a-new-standard-for-oversight",
+        "quote": "[![govtech-logo-rev-no-block.svg](https://erepublic.brightspotcdn.com/20/d5/e584dd854a958e0f516425135f21/govtech-logo-rev-no-block.svg)](/) ✕ ## IE 11 Not Supported For optimal browsing, we recommend Chrome, Firefox or S"
+      }
+    ]
+  },
+  {
+    "id": "ff90001497",
+    "title": "Trump Signs Voluntary AI Model Review Executive Order - Let's Data Science",
+    "source": {
+      "name": "letsdatascience.com",
+      "type": "aggregator",
+      "url": "https://letsdatascience.com/news/trump-signs-voluntary-ai-model-review-executive-order-25c049ac"
+    },
+    "publishedAt": "2026-06-04T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "Anthropic",
+        "type": "company"
+      },
+      {
+        "name": "US AI Executive Order",
+        "type": "policy"
+      }
+    ],
+    "summary": "letsdatascience.com 发布的信息被归类为「政策 / 监管」。核心内容：Trump Signs Voluntary AI Model Review Executive Order | 7.2 Relevance Score Photo: assets.realclear.com · rights & takedowns President Donald Trump signed an executive order on June 2 titled \"Promoting Advanced Artificial Intelligence Innovation and Security,…",
+    "keyFacts": [
+      "letsdatascience.com 于 2026-06-04 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：Trump Signs Voluntary AI Model Review Executive Order | 7.2 Relevance Score Photo: assets.realclear.com · rights & takedowns President Donald Trump signed an executive order on June 2 titled \"Promoting Advanced Artificial Intelligence Innovation and Security,…"
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 letsdatascience.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "letsdatascience.com",
+        "url": "https://letsdatascience.com/news/trump-signs-voluntary-ai-model-review-executive-order-25c049ac",
+        "quote": "[Skip to content](#main-content) [![LDS Logo](/lds_logo.svg) LDS Let's Data ScienceLEARN • BUILD • STAY AHEAD](/) [Sign in](/login?redirect=%2Fnews%2Ftrump-signs-voluntary-ai-model-review-executive-order-25c049ac) Policy"
+      }
+    ]
+  },
+  {
+    "id": "9054880b33",
+    "title": "Security of 100 AI Agents Tested and Ranked – What You Need to Know - SecurityWeek",
+    "source": {
+      "name": "securityweek.com",
+      "type": "aggregator",
+      "url": "https://www.securityweek.com/security-of-100-ai-agents-tested-and-ranked-what-you-need-to-know/amp/"
+    },
+    "publishedAt": "2026-06-03T00:00:00.000Z",
+    "language": "en",
+    "category": "infrastructure",
+    "eventType": "adoption",
+    "entities": [
+      {
+        "name": "securityweek.com",
+        "type": "institution"
+      }
+    ],
+    "summary": "securityweek.com 发布的信息被归类为「基础设施 / 采用」。核心内容：Security of 100 AI Agents Tested and Ranked – What You Need to Know The AI Risk Quadrant evaluates AI agents based on three factors: how vulnerable they are to compromise, the potential impact of a breach, and the strength of their security defenses.",
+    "keyFacts": [
+      "securityweek.com 于 2026-06-03 发布或报道该信息。",
+      "该信息被归类为「基础设施」，事件类型为「采用」。",
+      "新闻正文要点：Security of 100 AI Agents Tested and Ranked – What You Need to Know The AI Risk Quadrant evaluates AI agents based on three factors: how vulnerable they are to compromise, the potential impact of a breach, and the strength of their security defenses."
+    ],
+    "impactScore": 4,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "算力合作有机会改善模型供给能力和训练容量。",
+      "关注 securityweek.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "securityweek.com",
+        "url": "https://www.securityweek.com/security-of-100-ai-agents-tested-and-ranked-what-you-need-to-know/amp/",
+        "quote": "## SecurityWeek ### [Artificial Intelligence](https://www.securityweek.com/category/artificial-intelligence/) # Security of 100 AI Agents Tested and Ranked – What You Need to Know The AI Risk Quadrant evaluates AI agents"
+      }
+    ]
+  },
+  {
+    "id": "cbee4a2b68",
+    "title": "From AI Chaos To Confidence: The Governance Flywheel Executives Need - Forbes",
+    "source": {
+      "name": "forbes.com",
+      "type": "aggregator",
+      "url": "https://www.forbes.com/sites/geraldleonard/2026/06/08/from-ai-chaos-to-confidence-the-governance-flywheel-executives-need/"
+    },
+    "publishedAt": "2026-06-08T00:00:00.000Z",
+    "language": "en",
+    "category": "policy",
+    "eventType": "regulation",
+    "entities": [
+      {
+        "name": "forbes.com",
+        "type": "institution"
+      }
+    ],
+    "summary": "forbes.com 发布的信息被归类为「政策 / 监管」。核心内容：From AI Chaos To Confidence: The Governance Flywheel Executives Need ByGerald J.",
+    "keyFacts": [
+      "forbes.com 于 2026-06-08 发布或报道该信息。",
+      "该信息被归类为「政策」，事件类型为「监管」。",
+      "新闻正文要点：From AI Chaos To Confidence: The Governance Flywheel Executives Need ByGerald J."
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "更清晰的政策框架有助于降低负责任部署的不确定性。",
+      "关注 forbes.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+      "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "forbes.com",
+        "url": "https://www.forbes.com/sites/geraldleonard/2026/06/08/from-ai-chaos-to-confidence-the-governance-flywheel-executives-need/",
+        "quote": "This is a BETA experience. opt-out [Leadership](https://www.forbes.com/leadership/)[Leadership Strategies](https://www.forbes.com/leadership-strategy/) # From AI Chaos To Confidence: The Governance Flywheel Executives Ne"
+      }
+    ]
+  },
+  {
+    "id": "ffb80f0197",
+    "title": "AI: Kudos to 3 AI Arbiters on ‘Against the Grain’ Calls. ARD #91 - AI: Reset to Zero",
+    "source": {
+      "name": "michaelparekh.substack.com",
+      "type": "aggregator",
+      "url": "https://michaelparekh.substack.com/p/ai-kudos-to-3-ai-arbiters-on-against"
+    },
+    "publishedAt": "2026-06-05T00:00:00.000Z",
+    "language": "en",
+    "category": "funding",
+    "eventType": "investment",
+    "entities": [
+      {
+        "name": "michaelparekh.substack.com",
+        "type": "institution"
+      }
+    ],
+    "summary": "michaelparekh.substack.com 发布的信息被归类为「融资 / 投资」。核心内容：(1) S&P Holds the Line on SpaceX/xAI Early Index Inclusion **Bloomberg** had it — **“SpaceX, other mega IPOs denied fast index entry by S&P”** — no waiver of the typical year of public-market seasoning, despite the pressure ahead of the IPO.",
+    "keyFacts": [
+      "michaelparekh.substack.com 于 2026-06-05 发布或报道该信息。",
+      "该信息被归类为「融资」，事件类型为「投资」。",
+      "新闻正文要点：(1) S&P Holds the Line on SpaceX/xAI Early Index Inclusion **Bloomberg** had it — **“SpaceX, other mega IPOs denied fast index entry by S&P”** — no waiver of the typical year of public-market seasoning, despite the pressure ahead of the IPO."
+    ],
+    "impactScore": 5,
+    "sentiment": "positive",
+    "riskLevel": "medium",
+    "opportunities": [
+      "资本流入可能加速算力、人才和商业化扩张。",
+      "关注 michaelparekh.substack.com 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+      "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "michaelparekh.substack.com",
+        "url": "https://michaelparekh.substack.com/p/ai-kudos-to-3-ai-arbiters-on-against",
+        "quote": "# [AI: Reset to Zero](/) [AI Ramblings Daily](https://michaelparekh.substack.com/s/ai-ramblings-daily/?utm_source=substack&utm_medium=menu) # AI: Kudos to 3 AI Arbiters on ‘Against the Grain’ Calls. ARD #91 ### ...S&P ho"
+      }
+    ]
+  },
+  {
+    "id": "90b65162fd",
+    "title": "OpenAI Introduces Lockdown Mode to Protect Against Cyberattacks - Zamin.uz",
+    "source": {
+      "name": "zamin.uz",
+      "type": "aggregator",
+      "url": "https://zamin.uz/en/technology/205735-openai-introduces-lockdown-mode-to-protect-against-cyberattacks.html"
+    },
+    "publishedAt": "2026-06-06T00:00:00.000Z",
+    "language": "en",
+    "category": "model",
+    "eventType": "release",
+    "entities": [
+      {
+        "name": "OpenAI",
+        "type": "company"
+      },
+      {
+        "name": "Google",
+        "type": "company"
+      },
+      {
+        "name": "ChatGPT",
+        "type": "product"
+      }
+    ],
+    "summary": "zamin.uz 发布的信息被归类为「模型 / 发布」。核心内容：OpenAI Introduces Lockdown Mode to Protect Against Cyberattacks ·7·Technology OpenAI has announced a new Lockdown Mode feature for ChatGPT users.",
+    "keyFacts": [
+      "zamin.uz 于 2026-06-06 发布或报道该信息。",
+      "该信息被归类为「模型」，事件类型为「发布」。",
+      "新闻正文要点：OpenAI Introduces Lockdown Mode to Protect Against Cyberattacks ·7·Technology OpenAI has announced a new Lockdown Mode feature for ChatGPT users."
+    ],
+    "impactScore": 5,
+    "sentiment": "mixed",
+    "riskLevel": "high",
+    "opportunities": [
+      "模型能力提升有机会扩展代码、智能体和专业工作流等高价值场景。",
+      "关注 zamin.uz 的团队可将该信号用于产品、技术或风险路线规划。"
+    ],
+    "risks": [
+      "风险等级为「高」；下游使用者应结合引用来源复核关键判断。"
+    ],
+    "evidence": [
+      {
+        "sourceName": "zamin.uz",
+        "url": "https://zamin.uz/en/technology/205735-openai-introduces-lockdown-mode-to-protect-against-cyberattacks.html",
+        "quote": "[Asosiy kontentga oʻtish](#main) [![Zamin](/zamin_logo.svg \"Zamin\")](/en/) * [Uzbekistan](/en/uzbekistan/) * [World](/en/world/) * [Society](/en/society/) * [Tech](/en/technology/) * [Sport](/en/sport/) * [Auto](/en/auto"
+      }
+    ]
+  }
+]

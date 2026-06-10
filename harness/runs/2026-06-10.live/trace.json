@@ -1,0 +1,65 @@
+{
+  "runId": "2026-06-10.live",
+  "stages": [
+    {
+      "name": "ingest",
+      "startedAt": "2026-06-10T02:42:34.831Z",
+      "completedAt": "2026-06-10T02:42:34.833Z",
+      "durationMs": 2,
+      "inputCount": 0,
+      "outputCount": 20,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "name": "normalize",
+      "startedAt": "2026-06-10T02:42:34.833Z",
+      "completedAt": "2026-06-10T02:42:34.835Z",
+      "durationMs": 2,
+      "inputCount": 20,
+      "outputCount": 20,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "name": "extract",
+      "startedAt": "2026-06-10T02:42:34.835Z",
+      "completedAt": "2026-06-10T02:42:34.847Z",
+      "durationMs": 12,
+      "inputCount": 20,
+      "outputCount": 20,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "name": "validate",
+      "startedAt": "2026-06-10T02:42:34.847Z",
+      "completedAt": "2026-06-10T02:42:34.849Z",
+      "durationMs": 2,
+      "inputCount": 20,
+      "outputCount": 20,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "name": "analyze",
+      "startedAt": "2026-06-10T02:42:34.849Z",
+      "completedAt": "2026-06-10T02:42:34.850Z",
+      "durationMs": 1,
+      "inputCount": 20,
+      "outputCount": 5,
+      "warnings": [],
+      "errors": []
+    },
+    {
+      "name": "render",
+      "startedAt": "2026-06-10T02:42:34.852Z",
+      "completedAt": "2026-06-10T02:42:34.853Z",
+      "durationMs": 1,
+      "inputCount": 5,
+      "outputCount": 2,
+      "warnings": [],
+      "errors": []
+    }
+  ]
+}

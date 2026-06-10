@@ -29,6 +29,66 @@ npm run eval
 - `harness/runs/2026-06-08.sample/trace.json`
 - `harness/runs/2026-06-08.sample/metrics.json`
 
+## 接入真实数据
+
+项目支持通过 Tavily 拉取近期真实 AI 新闻候选数据：
+
+```bash
+cp .env.example .env
+# 编辑 .env，填入 TAVILY_API_KEY
+npm run ingest:live
+npm run demo:live
+```
+
+可选环境变量：
+
+```bash
+NEWS_LIMIT=20
+TAVILY_DAYS=7
+```
+
+live 模式会生成：
+
+- `data/raw/ai-news.live.json`
+- `data/processed/structured.live.json`
+- `output/structured-insights.live.json`
+- `output/daily-report.live.md`
+- `output/daily-report.live.html`
+
+Tavily 只负责搜索和正文抽取，后续结构化、校验、分析、评估和报告生成仍然走项目自己的 harness。
+
+## 接入 OpenRouter / Claude Fable
+
+项目支持通过 OpenRouter 调用 `~anthropic/claude-fable-latest` 进行结构化抽取和聚合分析。默认关闭，避免没有 key 时影响本地 demo。
+
+在 `.env` 中设置：
+
+```bash
+OPENROUTER_API_KEY=sk-or-你的-key
+USE_LLM=true
+LLM_PROVIDER=openrouter
+OPENROUTER_MODEL=~anthropic/claude-fable-latest
+OPENROUTER_BASE_URL=https://openrouter.ai/api/v1
+```
+
+然后运行：
+
+```bash
+npm run demo
+# 或者配合 Tavily live 数据
+npm run ingest:live
+npm run demo:live
+```
+
+OpenRouter 输出仍然会经过 Zod Schema 校验；如果模型输出不符合结构化契约，系统会回退到 deterministic 结果，保证 pipeline 可跑通。
+
+如果需要切回 DeepSeek，可以设置：
+
+```bash
+LLM_PROVIDER=deepseek
+DEEPSEEK_API_KEY=sk-你的-key
+```
+
 ## 系统架构
 
 ```text
@@ -64,7 +124,7 @@ DailyInsight 不是一次性摘要生成器，而是一个轻量 AI workflow har
 3. 只基于通过校验的数据做聚合分析
 4. 根据结构化事实和证据生成中文日报
 
-未来接入真实模型时，可以替换 `extract` 和 `analyze` 阶段，但保留现有 schema、validation、trace 和 eval。
+接入真实模型时，模型只替换 `extract` 和 `analyze` 阶段，现有 schema、validation、trace 和 eval 会继续约束输出质量。
 
 ## 未来 MCP 扩展
 

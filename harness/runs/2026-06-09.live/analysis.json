@@ -1,0 +1,234 @@
+{
+  "generatedAt": "2026-06-09T10:20:24.746Z",
+  "topHotspots": [
+    {
+      "theme": "AI 治理与安全监管持续升温",
+      "summary": "AI 治理与安全监管持续升温共出现在 9 条新闻中，来源包括 reuters.com, dallasexpress.com, telecoms.com, vitallaw.com, govtech.com, mashable.com, forbes.com, letsdatascience.com, cyberscoop.com。该主题的平均影响力评分为 4.22。",
+      "relatedItemIds": [
+        "b092e663f6",
+        "102fd5df6e",
+        "65f9dedfb8",
+        "482296bfb6",
+        "e0ea45e675",
+        "6402f0cc4a",
+        "d908e109f5",
+        "ff90001497",
+        "1cae117015"
+      ],
+      "averageImpact": 4.22
+    },
+    {
+      "theme": "资本市场继续押注前沿 AI 规模化",
+      "summary": "资本市场继续押注前沿 AI 规模化共出现在 6 条新闻中，来源包括 washingtonpost.com, gizmodo.com, businessinsider.com, csoonline.com, devdiscourse.com, axios.com。该主题的平均影响力评分为 4.17。",
+      "relatedItemIds": [
+        "45ea4b7527",
+        "a2313f8a9e",
+        "5bddd55145",
+        "f24c2aa346",
+        "a97a4704d8",
+        "57e5017511"
+      ],
+      "averageImpact": 4.17
+    },
+    {
+      "theme": "算力基础设施成为战略杠杆",
+      "summary": "算力基础设施成为战略杠杆共出现在 3 条新闻中，来源包括 cyberscoop.com, itnews.com.au, securityweek.com。该主题的平均影响力评分为 4。",
+      "relatedItemIds": [
+        "c652e8ac17",
+        "988d884832",
+        "9054880b33"
+      ],
+      "averageImpact": 4
+    },
+    {
+      "theme": "AI 正在进入企业级产品界面",
+      "summary": "AI 正在进入企业级产品界面共出现在 2 条新闻中，来源包括 apnews.com, firstpost.com。该主题的平均影响力评分为 2.5。",
+      "relatedItemIds": [
+        "c6ffaf80fc",
+        "b163c60d89"
+      ],
+      "averageImpact": 2.5
+    }
+  ],
+  "deepDives": [
+    {
+      "title": "AI 治理与安全监管持续升温",
+      "analysis": "AI 治理与安全监管持续升温共出现在 9 条新闻中，来源包括 reuters.com, dallasexpress.com, telecoms.com, vitallaw.com, govtech.com, mashable.com, forbes.com, letsdatascience.com, cyberscoop.com。该主题的平均影响力评分为 4.22。 该信号由 9 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。",
+      "relatedItemIds": [
+        "b092e663f6",
+        "102fd5df6e",
+        "65f9dedfb8",
+        "482296bfb6",
+        "e0ea45e675",
+        "6402f0cc4a",
+        "d908e109f5",
+        "ff90001497",
+        "1cae117015"
+      ]
+    },
+    {
+      "title": "资本市场继续押注前沿 AI 规模化",
+      "analysis": "资本市场继续押注前沿 AI 规模化共出现在 6 条新闻中，来源包括 washingtonpost.com, gizmodo.com, businessinsider.com, csoonline.com, devdiscourse.com, axios.com。该主题的平均影响力评分为 4.17。 该信号由 6 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。",
+      "relatedItemIds": [
+        "45ea4b7527",
+        "a2313f8a9e",
+        "5bddd55145",
+        "f24c2aa346",
+        "a97a4704d8",
+        "57e5017511"
+      ]
+    },
+    {
+      "title": "算力基础设施成为战略杠杆",
+      "analysis": "算力基础设施成为战略杠杆共出现在 3 条新闻中，来源包括 cyberscoop.com, itnews.com.au, securityweek.com。该主题的平均影响力评分为 4。 该信号由 3 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。",
+      "relatedItemIds": [
+        "c652e8ac17",
+        "988d884832",
+        "9054880b33"
+      ]
+    }
+  ],
+  "trends": [
+    "官方来源占样本的 0%，产品发布、政策声明和企业合作类信息具备较好的可追溯性。",
+    "本次识别出 4 个热点主题，说明当日 AI 舆情并非由单一事件驱动，而是由模型、资本、治理、企业应用等多条线索共同推动。",
+    "15 条记录被标记为高风险，风险主要集中在治理、安全、网络安全和高级模型能力外溢等方向。",
+    "企业落地、代码智能体、部署控制和中英文技术社区讨论，是当前 AI 应用侧的连续信号。"
+  ],
+  "risks": [
+    "风险等级为「高」；下游使用者应结合引用来源复核关键判断。",
+    "风险等级为「中」；下游使用者应结合引用来源复核关键判断。",
+    "资本和算力集中可能带来成本、访问门槛和市场力量过度集中的问题。",
+    "治理或安全相关变化可能带来合规、部署节奏和责任边界的不确定性。",
+    "风险等级为「低」；下游使用者应结合引用来源复核关键判断。"
+  ],
+  "opportunities": [
+    "产品集成能把 AI 能力转化为更可复制的企业采用路径。",
+    "关注 apnews.com 的团队可将该信号用于产品、技术或风险路线规划。",
+    "资本流入可能加速算力、人才和商业化扩张。",
+    "关注 washingtonpost.com 的团队可将该信号用于产品、技术或风险路线规划。",
+    "更清晰的政策框架有助于降低负责任部署的不确定性。",
+    "关注 reuters.com 的团队可将该信号用于产品、技术或风险路线规划。"
+  ],
+  "sourceAppendix": [
+    {
+      "id": "c6ffaf80fc",
+      "title": "Anthropic urges a way to pause AI development as risks grow with the tech advances - AP News",
+      "sourceName": "apnews.com",
+      "url": "https://apnews.com/article/anthropic-artificial-intelligence-ai-938c99158e5953601cf3322f1cec12af"
+    },
+    {
+      "id": "45ea4b7527",
+      "title": "AI companies are barreling toward huge Wall Street debuts. A look at the biggest players - The Washington Post",
+      "sourceName": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/business/2026/06/04/ai-artificial-intelligence-ipo-openai-spacex-anthropic/a814756a-5fca-11f1-9c46-d6211372eede_story.html"
+    },
+    {
+      "id": "b092e663f6",
+      "title": "Meta enters enterprise AI race with new business agent - Reuters",
+      "sourceName": "reuters.com",
+      "url": "https://www.reuters.com/business/meta-launches-enterprise-focused-ai-business-agent-automate-daily-operations-2026-06-03/"
+    },
+    {
+      "id": "c652e8ac17",
+      "title": "Anthropic expanding access to Project Glasswing - CyberScoop",
+      "sourceName": "cyberscoop.com",
+      "url": "https://cyberscoop.com/anthropic-project-glasswing-expansion-critical-infrastructure-claude-mythos/"
+    },
+    {
+      "id": "988d884832",
+      "title": "Anthropic opens Claude Mythos Preview AI program to Australia - iTnews",
+      "sourceName": "itnews.com.au",
+      "url": "https://www.itnews.com.au/news/anthropic-opens-claude-mythos-preview-ai-program-to-australia-626399"
+    },
+    {
+      "id": "b163c60d89",
+      "title": "Anthropic sounds alarm on self-improving AI, says world should be ready to hit the brakes - Firstpost",
+      "sourceName": "firstpost.com",
+      "url": "https://www.firstpost.com/tech/anthropic-sounds-alarm-on-self-improving-ai-says-world-should-be-ready-to-hit-the-brakes-14019039.html"
+    },
+    {
+      "id": "a2313f8a9e",
+      "title": "Anthropic Lets Claude Mythos Spread Its Glasswings - Gizmodo",
+      "sourceName": "gizmodo.com",
+      "url": "https://gizmodo.com/anthropic-lets-claude-mythos-spread-its-glasswings-2000766445"
+    },
+    {
+      "id": "102fd5df6e",
+      "title": "Anthropic Admitted Claude Is Close To Self-Improvement — Here’s What That Means - Dallas Express",
+      "sourceName": "dallasexpress.com",
+      "url": "https://dallasexpress.com/business-markets/anthropic-admitted-claude-is-close-to-self-improvement-heres-what-that-means/"
+    },
+    {
+      "id": "5bddd55145",
+      "title": "Anthropic President Daniela Amodei was asked about tokenmaxxing. Here's what she said. - Business Insider",
+      "sourceName": "businessinsider.com",
+      "url": "https://www.businessinsider.com/anthropic-president-daniela-amodei-tokenmaxxing-ai-coding-claude-code-2026-6"
+    },
+    {
+      "id": "f24c2aa346",
+      "title": "OpenAI responds to White House executive order on AI governance - csoonline.com",
+      "sourceName": "csoonline.com",
+      "url": "https://www.csoonline.com/article/4181294/openai-responds-to-white-house-executive-order-on-ai-governance.html"
+    },
+    {
+      "id": "65f9dedfb8",
+      "title": "Anthropic's Project Glasswing expands membership, extends remit - Telecoms",
+      "sourceName": "telecoms.com",
+      "url": "https://www.telecoms.com/ai/anthropic-s-project-glasswing-expands-membership-extends-remit"
+    },
+    {
+      "id": "a97a4704d8",
+      "title": "Anthropic Sounds Alarm on AI's Self-Improving Capabilities - Devdiscourse",
+      "sourceName": "devdiscourse.com",
+      "url": "https://www.devdiscourse.com/article/business/3930560-anthropic-sounds-alarm-on-ais-self-improving-capabilities"
+    },
+    {
+      "id": "482296bfb6",
+      "title": "AI Dangers Demand Cautious Policy Response, House Subcommittee Told (Jun 4, 2026) - VitalLaw.com",
+      "sourceName": "vitallaw.com",
+      "url": "https://www.vitallaw.com/news/ai-dangers-demand-cautious-policy-response-house-subcommittee-told/cspd012c9a23458e974580a8b148380fc36b17"
+    },
+    {
+      "id": "e0ea45e675",
+      "title": "The Mythos Race: Trump’s New EO and Glasswing’s Expansion - govtech.com",
+      "sourceName": "govtech.com",
+      "url": "https://www.govtech.com/blogs/lohrmann-on-cybersecurity/the-mythos-race-trumps-new-eo-and-glasswings-expansion"
+    },
+    {
+      "id": "6402f0cc4a",
+      "title": "OpenAI and the White House have competing visions for regulating artificial intelligence - Mashable",
+      "sourceName": "mashable.com",
+      "url": "https://mashable.com/tech/openai-clashes-with-washington-over-ai-regulation"
+    },
+    {
+      "id": "d908e109f5",
+      "title": "Lawmakers Are Aiming To Regulate AI-Builds-AI Before AI Gets Entirely Beyond Human Control - Forbes",
+      "sourceName": "forbes.com",
+      "url": "https://www.forbes.com/sites/lanceeliot/2026/06/09/lawmakers-are-aiming-to-regulate-ai-builds-ai-before-ai-gets-entirely-beyond-human-control/"
+    },
+    {
+      "id": "ff90001497",
+      "title": "Trump Signs Voluntary AI Model Review Executive Order - Let's Data Science",
+      "sourceName": "letsdatascience.com",
+      "url": "https://letsdatascience.com/news/trump-signs-voluntary-ai-model-review-executive-order-25c049ac"
+    },
+    {
+      "id": "1cae117015",
+      "title": "Trump administration releases scaled-back AI executive order - CyberScoop",
+      "sourceName": "cyberscoop.com",
+      "url": "https://cyberscoop.com/donald-trump-white-house-ai-executive-order-scaled-back/"
+    },
+    {
+      "id": "9054880b33",
+      "title": "Security of 100 AI Agents Tested and Ranked – What You Need to Know - SecurityWeek",
+      "sourceName": "securityweek.com",
+      "url": "https://www.securityweek.com/security-of-100-ai-agents-tested-and-ranked-what-you-need-to-know/amp/"
+    },
+    {
+      "id": "57e5017511",
+      "title": "Exclusive: Dems introduce bill for \"responsible\" defense AI - Axios",
+      "sourceName": "axios.com",
+      "url": "https://www.axios.com/2026/06/05/democrats-bill-responsible-defense-ai"
+    }
+  ]
+}

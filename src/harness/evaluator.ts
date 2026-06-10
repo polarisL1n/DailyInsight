@@ -17,7 +17,9 @@ export async function evaluateRun(runId = "2026-06-08.sample"): Promise<void> {
     metrics.evidenceCoverage < 0.8 ? `evidenceCoverage below threshold: ${metrics.evidenceCoverage}` : "",
     metrics.reportCompleteness < 0.9 ? `reportCompleteness below threshold: ${metrics.reportCompleteness}` : "",
     trace.stages.length < 6 ? `trace stage count too low: ${trace.stages.length}` : "",
-    !report.includes("## 今日主要热点") ? "report missing 今日主要热点" : "",
+    !report.includes("## 头版头条") ? "report missing 头版头条" : "",
+    !report.includes("## 今日重点新闻") ? "report missing 今日重点新闻" : "",
+    !report.includes("## 整体评述") ? "report missing 整体评述" : "",
     !report.includes("## 可视化展示") ? "report missing 可视化展示" : ""
   ].filter(Boolean);
 

@@ -88,14 +88,14 @@ function inferEntities(item: NormalizedNewsItem): InsightItem["entities"] {
 }
 
 function buildSummary(item: NormalizedNewsItem, category: InsightItem["category"], eventType: InsightItem["eventType"]): string {
-  return `${item.sourceName} 发布的信息被归类为「${translateCategory(category)} / ${translateEventType(eventType)}」。核心内容：${item.body}`;
+  return `${item.sourceName} 发布的信息被归类为「${translateCategory(category)} / ${translateEventType(eventType)}」。核心内容：${summarizeBody(item.body, item.title)}`;
 }
 
 function buildKeyFacts(item: NormalizedNewsItem, category: InsightItem["category"], eventType: InsightItem["eventType"]): string[] {
   return [
     `${item.sourceName} 于 ${item.publishedAt.slice(0, 10)} 发布或报道该信息。`,
     `该信息被归类为「${translateCategory(category)}」，事件类型为「${translateEventType(eventType)}」。`,
-    item.body
+    `新闻正文要点：${summarizeBody(item.body, item.title)}`
   ];
 }
 
@@ -143,6 +143,68 @@ function dedupeEntities(entities: InsightItem["entities"]): InsightItem["entitie
     seen.add(key);
     return true;
   });
+}
+
+function summarizeBody(body: string, title: string): string {
+  const cleaned = selectArticleSnippet(cleanNewsText(body), title);
+  const sentence = cleaned.split(/(?<=[.!?。！？])\s+/).find((part) => part.length >= 60) ?? cleaned;
+  return truncate(sentence, 260);
+}
+
+function cleanNewsText(value: string): string {
+  return value
+    .replace(/<[^>]+>/g, " ")
+    .replace(/!\[[^\]]*]\([^)]*\)/g, " ")
+    .replace(/\[[^\]]+]\([^)]*\)/g, (match) => match.replace(/^\[|\]\([^)]*\)$/g, ""))
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/\b(Menu|Advertisement|Subscribe|Newsletter|Skip to main content|TOP STORIES|SECTIONS|Latest News|Related Topics)\b/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function selectArticleSnippet(cleaned: string, title: string): string {
+  const titleCore = title
+    .replace(/\s+-\s+[^-]+$/, "")
+    .replace(/[^\p{L}\p{N}\s]/gu, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  const normalized = cleaned.replace(/\s+/g, " ");
+  const titleIndex = titleCore.length > 20
+    ? normalized.toLowerCase().indexOf(titleCore.toLowerCase().slice(0, 60))
+    : -1;
+
+  const candidate = titleIndex >= 0 ? normalized.slice(titleIndex) : pickBestHeadingSegment(normalized);
+  return candidate
+    .split(/\s(?:\* World|\* U\.S\.|\* Politics|Add .*? on Google|Got a news tip|Read more|Sign up|Share this article)\s/i)[0]
+    .replace(/^#+\s*/, "")
+    .trim();
+}
+
+function pickBestHeadingSegment(value: string): string {
+  const segments = value
+    .replace(/#{1,3}\s+/g, " # ")
+    .split(/\s#\s/)
+    .map((segment) => segment.trim())
+    .filter((segment) => segment.length > 80);
+
+  if (segments.length === 0) return value;
+
+  return segments
+    .map((segment) => ({ segment, score: scoreArticleSegment(segment) }))
+    .sort((a, b) => b.score - a.score)[0].segment;
+}
+
+function scoreArticleSegment(segment: string): number {
+  const lower = segment.toLowerCase();
+  let score = 0;
+  if (/(ai|artificial intelligence|anthropic|openai|claude|model|agent|人工智能|大模型|智能体)/.test(lower)) score += 3;
+  if (/(by\s+[a-z]|jun\s+\d|2026|mins?|hours?)/i.test(segment)) score += 1;
+  if (/(menu|newsletter|advertisement|latest news|related topics)/i.test(segment)) score -= 2;
+  return score + Math.min(segment.length / 1000, 2);
+}
+
+function truncate(value: string, maxLength: number): string {
+  return value.length > maxLength ? `${value.slice(0, maxLength - 1)}…` : value;
 }
 
 function translateCategory(category: InsightItem["category"]): string {

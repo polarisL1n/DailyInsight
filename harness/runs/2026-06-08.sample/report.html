@@ -16,8 +16,14 @@
     .meta { color: var(--muted); font-size: 14px; }
     .grid { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
     .panel { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 16px; }
+    .front-page { background:#f4f8f5; border-color:#b9cec8; }
+    .dek { color: var(--muted); font-weight: 600; }
     .metric { font-size: 28px; font-weight: 700; }
     .charts { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .news-list { display:grid; grid-template-columns: 1fr; gap: 14px; }
+    .badge-row { display:flex; flex-wrap:wrap; gap:8px; margin: 8px 0 12px; }
+    .badge { border:1px solid var(--line); border-radius: 999px; padding: 4px 8px; font-size: 12px; color: var(--muted); background:#fff; }
+    .evidence { border-left: 3px solid var(--accent); padding-left: 12px; color: var(--muted); font-size: 14px; }
     .bar { display:flex; align-items:center; gap:10px; margin: 9px 0; }
     .label { width: 128px; font-size: 13px; color: var(--muted); }
     .track { flex:1; height: 12px; background:#e6eaee; border-radius: 4px; overflow:hidden; }
@@ -37,50 +43,325 @@
       <p class="meta">生成时间：2026-06-08T08:00:00.000Z；样本规模：12 条已校验 AI 新闻。</p>
     </header>
 
-    <section class="grid">
-      <div class="panel"><div class="metric">100%</div><div class="meta">Schema 通过率</div></div>
-      <div class="panel"><div class="metric">100%</div><div class="meta">证据覆盖率</div></div>
-      <div class="panel"><div class="metric">100%</div><div class="meta">报告完整度</div></div>
+    <h2>头版头条</h2>
+    <section class="panel front-page">
+      <h3>AI 治理与安全监管持续升温</h3>
+      <div class="badge-row">
+        <span class="badge">头版</span>
+        <span class="badge">相关新闻 3 条</span>
+      </div>
+      <p>今日 AI 舆情的头版主线是「AI 治理与安全监管持续升温」。OpenAI相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 这条线索反映出 AI 行业正在从单纯的能力竞赛，转向能力发布、部署边界和治理约束并行演进。</p>
+      <p><strong>为什么重要：</strong>它的重要性不只在于单个产品或单家公司，而在于多条报道共同指向同一组问题：更强的模型如何发布、谁来评估风险、企业如何采用，以及监管是否会改变产业节奏。</p>
     </section>
 
-    <h2>今日主要热点</h2>
+    <h2>今日重点新闻</h2>
+    <section class="news-list">
+      
+    <article class="panel">
+      <h3>1. OpenAI publishes a frontier AI safety governance blueprint</h3>
+      <div class="badge-row">
+        <span class="badge">政策</span><span class="badge">高风险</span><span class="badge">OpenAI</span><span class="badge">2026-06-03</span>
+      </div>
+      <p><strong>简要总结：</strong>OpenAI相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security. 这条新闻的直接信息是：OpenAI 于 2026-06-03 发布或报道该信息。；该信息被归类为「政策」，事件类型为「监管」。。</p>
+      <p><strong>二次理解：</strong>背后的逻辑是监管正在追赶模型能力扩张，企业需要在创新速度和可解释、可审计的部署之间寻找平衡。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>2. US executive order seeks early government testing access to powerful AI models</h3>
+      <div class="badge-row">
+        <span class="badge">政策</span><span class="badge">高风险</span><span class="badge">Washington Post</span><span class="badge">2026-06-02</span>
+      </div>
+      <p><strong>简要总结：</strong>US AI Executive Order相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk. 这条新闻的直接信息是：Washington Post 于 2026-06-02 发布或报道该信息。；该信息被归类为「政策」，事件类型为「监管」。。</p>
+      <p><strong>二次理解：</strong>背后的逻辑是监管正在追赶模型能力扩张，企业需要在创新速度和可解释、可审计的部署之间寻找平衡。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>3. OpenAI and Dell partner to bring Codex to hybrid and on-prem enterprise environments</h3>
+      <div class="badge-row">
+        <span class="badge">产品</span><span class="badge">低风险</span><span class="badge">OpenAI</span><span class="badge">2026-05-18</span>
+      </div>
+      <p><strong>简要总结：</strong>OpenAI、Dell Technologies、Codex正在把 AI 能力推进到更具体的产品和企业使用场景中。 OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options. 这条新闻的直接信息是：OpenAI 于 2026-05-18 发布或报道该信息。；该信息被归类为「产品」，事件类型为「合作」。。</p>
+      <p><strong>二次理解：</strong>这类消息说明 AI 正在从演示能力转向可部署产品，后续竞争会更多体现在分发、权限控制和组织采用成本上。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>4. Anthropic raises Series H funding at a reported $965B valuation</h3>
+      <div class="badge-row">
+        <span class="badge">融资</span><span class="badge">中风险</span><span class="badge">Anthropic</span><span class="badge">2026-05-28</span>
+      </div>
+      <p><strong>简要总结：</strong>Anthropic、Claude相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools. 这条新闻的直接信息是：Anthropic 于 2026-05-28 发布或报道该信息。；该信息被归类为「融资」，事件类型为「投资」。。</p>
+      <p><strong>二次理解：</strong>资本继续进入前沿 AI，说明市场仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>5. Anthropic reportedly files confidential paperwork toward IPO</h3>
+      <div class="badge-row">
+        <span class="badge">融资</span><span class="badge">中风险</span><span class="badge">AP News</span><span class="badge">2026-06-01</span>
+      </div>
+      <p><strong>简要总结：</strong>Anthropic相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies. 这条新闻的直接信息是：AP News 于 2026-06-01 发布或报道该信息。；该信息被归类为「融资」，事件类型为「投资」。。</p>
+      <p><strong>二次理解：</strong>资本继续进入前沿 AI，说明市场仍相信规模、算力和人才密度会形成壁垒，但估值压力也会倒逼更快商业化。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>6. Anthropic expands compute partnership with Google and Broadcom</h3>
+      <div class="badge-row">
+        <span class="badge">基础设施</span><span class="badge">中风险</span><span class="badge">Anthropic</span><span class="badge">2026-04-01</span>
+      </div>
+      <p><strong>简要总结：</strong>Anthropic、Google、Broadcom相关动作集中在算力、关键基础设施和大规模部署能力建设上。 Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling. 这条新闻的直接信息是：Anthropic 于 2026-04-01 发布或报道该信息。；该信息被归类为「基础设施」，事件类型为「合作」。。</p>
+      <p><strong>二次理解：</strong>算力和基础设施成为核心变量，意味着 AI 竞争正在从模型参数延伸到供应链、部署位置和成本结构。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>7. Anthropic introduces Claude Opus 4.8</h3>
+      <div class="badge-row">
+        <span class="badge">模型</span><span class="badge">低风险</span><span class="badge">Anthropic</span><span class="badge">2026-05-28</span>
+      </div>
+      <p><strong>简要总结：</strong>Anthropic、Claude、Claude Opus围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency. 这条新闻的直接信息是：Anthropic 于 2026-05-28 发布或报道该信息。；该信息被归类为「模型」，事件类型为「发布」。。</p>
+      <p><strong>二次理解：</strong>值得注意的是，模型能力提升本身已经不是唯一看点，真正需要观察的是它会如何改变开发者工具、企业流程和安全边界。</p>
+    </article>
+  
+    <article class="panel">
+      <h3>8. ChatGPT release notes announce model retirement timeline</h3>
+      <div class="badge-row">
+        <span class="badge">模型</span><span class="badge">低风险</span><span class="badge">OpenAI Help Center</span><span class="badge">2026-06-04</span>
+      </div>
+      <p><strong>简要总结：</strong>OpenAI、ChatGPT围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management. 这条新闻的直接信息是：OpenAI Help Center 于 2026-06-04 发布或报道该信息。；该信息被归类为「模型」，事件类型为「发布」。。</p>
+      <p><strong>二次理解：</strong>值得注意的是，模型能力提升本身已经不是唯一看点，真正需要观察的是它会如何改变开发者工具、企业流程和安全边界。</p>
+    </article>
+  
+    </section>
+
+    <h2>主题脉络</h2>
     
     <section class="panel">
       <h3>AI 治理与安全监管持续升温</h3>
-      <p>AI 治理与安全监管持续升温共出现在 3 条新闻中，来源包括 OpenAI, Washington Post。该主题的平均影响力评分为 4。</p>
-      <p class="meta">关联记录：e9f059ce36, d9d1b1b338, 8b3e42b398</p>
-    </section>
-  
-    <section class="panel">
-      <h3>资本市场继续押注前沿 AI 规模化</h3>
-      <p>资本市场继续押注前沿 AI 规模化共出现在 2 条新闻中，来源包括 Anthropic, AP News。该主题的平均影响力评分为 4。</p>
-      <p class="meta">关联记录：50f82dd3d4, 77533bc877</p>
-    </section>
-  
-    <section class="panel">
-      <h3>AI 正在进入企业级产品界面</h3>
-      <p>AI 正在进入企业级产品界面共出现在 2 条新闻中，来源包括 OpenAI, 量子位。该主题的平均影响力评分为 4。</p>
-      <p class="meta">关联记录：3e14a3b29e, ea4634b377</p>
-    </section>
-  
-    <section class="panel">
-      <h3>算力基础设施成为战略杠杆</h3>
-      <p>算力基础设施成为战略杠杆共出现在 1 条新闻中，来源包括 Anthropic。该主题的平均影响力评分为 4。</p>
-      <p class="meta">关联记录：23ef9ebbc7</p>
+      <div class="badge-row">
+        <span class="badge">相关新闻 3 条</span>
+      </div>
+      <p class="dek">本版块围绕 OpenAI、US AI Executive Order、Anthropic 的近期动作展开，概括 3 条相关新闻的共同指向。</p>
+      <p>OpenAI相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 US AI Executive Order相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Anthropic相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。</p>
     </section>
   
     <section class="panel">
       <h3>前沿模型与智能体能力竞争加速</h3>
-      <p>前沿模型与智能体能力竞争加速共出现在 3 条新闻中，来源包括 Anthropic, OpenAI Help Center, ProdDraft。该主题的平均影响力评分为 3.67。</p>
-      <p class="meta">关联记录：1a6fd3a454, 2746fbe6df, 121ff44df4</p>
+      <div class="badge-row">
+        <span class="badge">相关新闻 3 条</span>
+      </div>
+      <p class="dek">本版块围绕 Anthropic、Claude、Claude Opus 的近期动作展开，概括 3 条相关新闻的共同指向。</p>
+      <p>Anthropic、Claude、Claude Opus围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 OpenAI、ChatGPT围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 Google围绕模型能力和智能体能力释放新信号，事件类型偏向采用。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。</p>
+    </section>
+  
+    <section class="panel">
+      <h3>资本市场继续押注前沿 AI 规模化</h3>
+      <div class="badge-row">
+        <span class="badge">相关新闻 2 条</span>
+      </div>
+      <p class="dek">本版块围绕 Anthropic、Claude 的近期动作展开，概括 2 条相关新闻的共同指向。</p>
+      <p>Anthropic、Claude相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 Anthropic相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。</p>
+    </section>
+  
+    <section class="panel">
+      <h3>AI 正在进入企业级产品界面</h3>
+      <div class="badge-row">
+        <span class="badge">相关新闻 2 条</span>
+      </div>
+      <p class="dek">本版块围绕 OpenAI、Dell Technologies、Codex 的近期动作展开，概括 2 条相关新闻的共同指向。</p>
+      <p>OpenAI、Dell Technologies、Codex正在把 AI 能力推进到更具体的产品和企业使用场景中。 量子位正在把 AI 能力推进到更具体的产品和企业使用场景中。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。</p>
+    </section>
+  
+    <section class="panel">
+      <h3>算力基础设施成为战略杠杆</h3>
+      <div class="badge-row">
+        <span class="badge">相关新闻 1 条</span>
+      </div>
+      <p class="dek">本版块围绕 Anthropic、Google、Broadcom 的近期动作展开，概括 1 条相关新闻的共同指向。</p>
+      <p>Anthropic、Google、Broadcom相关动作集中在算力、关键基础设施和大规模部署能力建设上。 综合来看，这个主题的关键不在于某一条新闻本身，而在于它显示出产业正在围绕能力边界、商业化速度和安全治理重新排序。</p>
     </section>
   
 
     <h2>重点事件深度分析</h2>
-    <section class="panel"><h3>AI 治理与安全监管持续升温</h3><p>AI 治理与安全监管持续升温共出现在 3 条新闻中，来源包括 OpenAI, Washington Post。该主题的平均影响力评分为 4。 该信号由 3 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。</p></section><section class="panel"><h3>资本市场继续押注前沿 AI 规模化</h3><p>资本市场继续押注前沿 AI 规模化共出现在 2 条新闻中，来源包括 Anthropic, AP News。该主题的平均影响力评分为 4。 该信号由 2 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。</p></section><section class="panel"><h3>AI 正在进入企业级产品界面</h3><p>AI 正在进入企业级产品界面共出现在 2 条新闻中，来源包括 OpenAI, 量子位。该主题的平均影响力评分为 4。 该信号由 2 条结构化记录支撑，因此报告将其视为跨来源趋势，而不是孤立新闻标题。</p></section>
+    <section class="panel"><h3>AI 治理与安全监管持续升温</h3><p>OpenAI相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 US AI Executive Order相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 Anthropic相关报道聚焦治理框架、安全评估和监管边界，显示政策讨论正在加速。 这些报道放在一起看，说明该主题已经进入需要持续跟踪的阶段：短期看影响产品发布和企业采用，中期看可能改变监管沟通、安全评估和资本预期。</p></section><section class="panel"><h3>前沿模型与智能体能力竞争加速</h3><p>Anthropic、Claude、Claude Opus围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 OpenAI、ChatGPT围绕模型能力和智能体能力释放新信号，事件类型偏向发布。 Google围绕模型能力和智能体能力释放新信号，事件类型偏向采用。 这些报道放在一起看，说明该主题已经进入需要持续跟踪的阶段：短期看影响产品发布和企业采用，中期看可能改变监管沟通、安全评估和资本预期。</p></section><section class="panel"><h3>资本市场继续押注前沿 AI 规模化</h3><p>Anthropic、Claude相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 Anthropic相关动态体现资本继续围绕前沿 AI、算力和商业化能力下注。 这些报道放在一起看，说明该主题已经进入需要持续跟踪的阶段：短期看影响产品发布和企业采用，中期看可能改变监管沟通、安全评估和资本预期。</p></section>
+
+    <h2>整体评述</h2>
+    <section class="panel">
+      <p>整体来看，今天最值得关注的是「AI 治理与安全监管持续升温」。这些新闻共同说明，AI 行业正在进入一个更克制但更复杂的阶段：能力仍在推进，但每一次推进都会同时触发安全、监管、资本和企业采用的问题。相比单条新闻本身，更重要的是 3 条高风险信号背后的共同趋势，也就是前沿 AI 正在从技术竞赛变成系统工程和社会治理问题。</p>
+    </section>
+
+    <h2>新闻来源内容摘要</h2>
+    <section class="news-list">
+      
+        <article class="panel">
+          <h3>1. OpenAI publishes a frontier AI safety governance blueprint</h3>
+          <div class="badge-row">
+            <span class="badge">来源：OpenAI</span>
+            <span class="badge">时间：2026-06-03</span>
+            <span class="badge">类别：政策</span>
+            <span class="badge">风险：高风险</span>
+          </div>
+          <p><strong>内容总结：</strong>OpenAI 发布的信息被归类为「政策 / 监管」。核心内容：OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>OpenAI 于 2026-06-03 发布或报道该信息。</li><li>该信息被归类为「政策」，事件类型为「监管」。</li><li>新闻正文要点：OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security.</li></ul>
+          <p class="evidence">证据片段：OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>2. Anthropic introduces Claude Opus 4.8</h3>
+          <div class="badge-row">
+            <span class="badge">来源：Anthropic</span>
+            <span class="badge">时间：2026-05-28</span>
+            <span class="badge">类别：模型</span>
+            <span class="badge">风险：低风险</span>
+          </div>
+          <p><strong>内容总结：</strong>Anthropic 发布的信息被归类为「模型 / 发布」。核心内容：Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>Anthropic 于 2026-05-28 发布或报道该信息。</li><li>该信息被归类为「模型」，事件类型为「发布」。</li><li>新闻正文要点：Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency.</li></ul>
+          <p class="evidence">证据片段：Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>3. Anthropic raises Series H funding at a reported $965B valuation</h3>
+          <div class="badge-row">
+            <span class="badge">来源：Anthropic</span>
+            <span class="badge">时间：2026-05-28</span>
+            <span class="badge">类别：融资</span>
+            <span class="badge">风险：中风险</span>
+          </div>
+          <p><strong>内容总结：</strong>Anthropic 发布的信息被归类为「融资 / 投资」。核心内容：Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>Anthropic 于 2026-05-28 发布或报道该信息。</li><li>该信息被归类为「融资」，事件类型为「投资」。</li><li>新闻正文要点：Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools.</li></ul>
+          <p class="evidence">证据片段：Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>4. Anthropic reportedly files confidential paperwork toward IPO</h3>
+          <div class="badge-row">
+            <span class="badge">来源：AP News</span>
+            <span class="badge">时间：2026-06-01</span>
+            <span class="badge">类别：融资</span>
+            <span class="badge">风险：中风险</span>
+          </div>
+          <p><strong>内容总结：</strong>AP News 发布的信息被归类为「融资 / 投资」。核心内容：AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>AP News 于 2026-06-01 发布或报道该信息。</li><li>该信息被归类为「融资」，事件类型为「投资」。</li><li>新闻正文要点：AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies.</li></ul>
+          <p class="evidence">证据片段：AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>5. US executive order seeks early government testing access to powerful AI models</h3>
+          <div class="badge-row">
+            <span class="badge">来源：Washington Post</span>
+            <span class="badge">时间：2026-06-02</span>
+            <span class="badge">类别：政策</span>
+            <span class="badge">风险：高风险</span>
+          </div>
+          <p><strong>内容总结：</strong>Washington Post 发布的信息被归类为「政策 / 监管」。核心内容：Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>Washington Post 于 2026-06-02 发布或报道该信息。</li><li>该信息被归类为「政策」，事件类型为「监管」。</li><li>新闻正文要点：Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk.</li></ul>
+          <p class="evidence">证据片段：Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>6. ChatGPT release notes announce model retirement timeline</h3>
+          <div class="badge-row">
+            <span class="badge">来源：OpenAI Help Center</span>
+            <span class="badge">时间：2026-06-04</span>
+            <span class="badge">类别：模型</span>
+            <span class="badge">风险：低风险</span>
+          </div>
+          <p><strong>内容总结：</strong>OpenAI Help Center 发布的信息被归类为「模型 / 发布」。核心内容：OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>OpenAI Help Center 于 2026-06-04 发布或报道该信息。</li><li>该信息被归类为「模型」，事件类型为「发布」。</li><li>新闻正文要点：OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management.</li></ul>
+          <p class="evidence">证据片段：OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>7. OpenAI and Dell partner to bring Codex to hybrid and on-prem enterprise environments</h3>
+          <div class="badge-row">
+            <span class="badge">来源：OpenAI</span>
+            <span class="badge">时间：2026-05-18</span>
+            <span class="badge">类别：产品</span>
+            <span class="badge">风险：低风险</span>
+          </div>
+          <p><strong>内容总结：</strong>OpenAI 发布的信息被归类为「产品 / 合作」。核心内容：OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>OpenAI 于 2026-05-18 发布或报道该信息。</li><li>该信息被归类为「产品」，事件类型为「合作」。</li><li>新闻正文要点：OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options.</li></ul>
+          <p class="evidence">证据片段：OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>8. Anthropic expands compute partnership with Google and Broadcom</h3>
+          <div class="badge-row">
+            <span class="badge">来源：Anthropic</span>
+            <span class="badge">时间：2026-04-01</span>
+            <span class="badge">类别：基础设施</span>
+            <span class="badge">风险：中风险</span>
+          </div>
+          <p><strong>内容总结：</strong>Anthropic 发布的信息被归类为「基础设施 / 合作」。核心内容：Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>Anthropic 于 2026-04-01 发布或报道该信息。</li><li>该信息被归类为「基础设施」，事件类型为「合作」。</li><li>新闻正文要点：Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling.</li></ul>
+          <p class="evidence">证据片段：Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>9. Anthropic discusses industry coordination for possible AI development pause</h3>
+          <div class="badge-row">
+            <span class="badge">来源：Washington Post</span>
+            <span class="badge">时间：2026-06-05</span>
+            <span class="badge">类别：政策</span>
+            <span class="badge">风险：高风险</span>
+          </div>
+          <p><strong>内容总结：</strong>Washington Post 发布的信息被归类为「政策 / 监管」。核心内容：Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>Washington Post 于 2026-06-05 发布或报道该信息。</li><li>该信息被归类为「政策」，事件类型为「监管」。</li><li>新闻正文要点：Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research.</li></ul>
+          <p class="evidence">证据片段：Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>10. Google positions AI across Search, Workspace, and Android</h3>
+          <div class="badge-row">
+            <span class="badge">来源：ProdDraft</span>
+            <span class="badge">时间：2026-06-07</span>
+            <span class="badge">类别：模型</span>
+            <span class="badge">风险：低风险</span>
+          </div>
+          <p><strong>内容总结：</strong>ProdDraft 发布的信息被归类为「模型 / 采用」。核心内容：A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model.</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>ProdDraft 于 2026-06-07 发布或报道该信息。</li><li>该信息被归类为「模型」，事件类型为「采用」。</li><li>新闻正文要点：A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model.</li></ul>
+          <p class="evidence">证据片段：A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model.</p>
+        </article>
+      
+        <article class="panel">
+          <h3>11. 机器之心关注多模态模型与智能体应用加速</h3>
+          <div class="badge-row">
+            <span class="badge">来源：机器之心</span>
+            <span class="badge">时间：2026-06-06</span>
+            <span class="badge">类别：应用</span>
+            <span class="badge">风险：低风险</span>
+          </div>
+          <p><strong>内容总结：</strong>机器之心 发布的信息被归类为「应用 / 采用」。核心内容：中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>机器之心 于 2026-06-06 发布或报道该信息。</li><li>该信息被归类为「应用」，事件类型为「采用」。</li><li>新闻正文要点：中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。</li></ul>
+          <p class="evidence">证据片段：中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。</p>
+        </article>
+      
+        <article class="panel">
+          <h3>12. 量子位报道 AI 编程工具进入企业研发流程</h3>
+          <div class="badge-row">
+            <span class="badge">来源：量子位</span>
+            <span class="badge">时间：2026-06-06</span>
+            <span class="badge">类别：产品</span>
+            <span class="badge">风险：低风险</span>
+          </div>
+          <p><strong>内容总结：</strong>量子位 发布的信息被归类为「产品 / 采用」。核心内容：中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。</p>
+          <p><strong>关键事实：</strong></p>
+          <ul><li>量子位 于 2026-06-06 发布或报道该信息。</li><li>该信息被归类为「产品」，事件类型为「采用」。</li><li>新闻正文要点：中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。</li></ul>
+          <p class="evidence">证据片段：中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。</p>
+        </article>
+      
+    </section>
 
     <h2>趋势判断</h2>
-    <ul><li>官方来源占样本的 50%，产品发布、政策声明和企业合作类信息具备较好的可追溯性。</li><li>本次识别出 5 个热点主题，说明当日 AI 舆情并非由单一事件驱动，而是由模型、资本、治理、企业应用等多条线索共同推动。</li><li>3 条记录被标记为高风险，风险主要集中在治理、安全、网络安全和高级模型能力外溢等方向。</li><li>企业落地、代码智能体、部署控制和中英文技术社区讨论，是当前 AI 应用侧的连续信号。</li></ul>
+    <ul><li>今日 AI 新闻不是单一技术发布驱动，而是由 5 条主题线索共同构成：模型能力、治理安全、企业采用和资本预期互相交织。</li><li>治理与安全议题明显升温，说明前沿模型发布正在从“能不能做”转向“如何安全发布、谁来验证、部署边界在哪里”。</li><li>3 条记录涉及较高风险，主要集中在高级模型能力外溢、网络安全、关键基础设施和监管边界。</li><li>企业落地、代码智能体、部署控制和中英文技术社区讨论，是当前 AI 应用侧的连续信号。</li></ul>
 
     <h2>风险与机会</h2>
     <section class="charts">
@@ -93,6 +374,13 @@
       <div class="panel"><h3>类别分布</h3><div class="bar"><div class="label">政策</div><div class="track"><div class="fill " style="width:100%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">模型</div><div class="track"><div class="fill " style="width:100%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">融资</div><div class="track"><div class="fill " style="width:67%"></div></div><span class="meta">2</span></div><div class="bar"><div class="label">产品</div><div class="track"><div class="fill " style="width:67%"></div></div><span class="meta">2</span></div><div class="bar"><div class="label">基础设施</div><div class="track"><div class="fill " style="width:33%"></div></div><span class="meta">1</span></div><div class="bar"><div class="label">应用</div><div class="track"><div class="fill " style="width:33%"></div></div><span class="meta">1</span></div></div>
       <div class="panel"><h3>影响力排行</h3><div class="bar"><div class="label">OpenAI publishes a frontier AI safety gove</div><div class="track"><div class="fill warn" style="width:100%"></div></div><span class="meta">5</span></div><div class="bar"><div class="label">OpenAI and Dell partner to bring Codex to </div><div class="track"><div class="fill warn" style="width:100%"></div></div><span class="meta">5</span></div><div class="bar"><div class="label">Anthropic introduces Claude Opus 4.8</div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div><div class="bar"><div class="label">Anthropic raises Series H funding at a rep</div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div><div class="bar"><div class="label">Anthropic reportedly files confidential pa</div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div><div class="bar"><div class="label">US executive order seeks early government </div><div class="track"><div class="fill warn" style="width:80%"></div></div><span class="meta">4</span></div></div>
       <div class="panel"><h3>风险态势</h3><div class="bar"><div class="label">高风险</div><div class="track"><div class="fill risk" style="width:50%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">中风险</div><div class="track"><div class="fill " style="width:50%"></div></div><span class="meta">3</span></div><div class="bar"><div class="label">低风险</div><div class="track"><div class="fill " style="width:100%"></div></div><span class="meta">6</span></div></div>
+    </section>
+
+    <h2>质量摘要</h2>
+    <section class="grid">
+      <div class="panel"><div class="metric">100%</div><div class="meta">Schema 通过率</div></div>
+      <div class="panel"><div class="metric">100%</div><div class="meta">证据覆盖率</div></div>
+      <div class="panel"><div class="metric">100%</div><div class="meta">报告完整度</div></div>
     </section>
 
     <h2>来源附录</h2>

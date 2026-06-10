@@ -8,16 +8,40 @@ export function renderMarkdown(analysis: Analysis, items: InsightItem[], metrics
     "",
     "## 执行摘要",
     "",
-    `本报告分析了 ${items.length} 条通过校验的 AI 相关新闻，识别出 ${analysis.topHotspots.length} 个主要热点主题。结构化 Schema 通过率为 ${toPercent(metrics.schemaValidity)}，证据覆盖率为 ${toPercent(metrics.evidenceCoverage)}。`,
+    `本期日报从 ${items.length} 条 AI 相关新闻中整理出 ${analysis.themeBriefs.length} 个主要主题。正文优先呈现新闻内容、主题脉络和行业含义，来源与结构化指标以标签和附录形式保留。`,
     "",
-    "## 今日主要热点",
+    "## 头版头条",
     "",
-    ...analysis.topHotspots.flatMap((hotspot, index) => [
-      `### ${index + 1}. ${hotspot.theme}`,
+    `### ${analysis.frontPage.headline}`,
+    "",
+    analysis.frontPage.lead,
+    "",
+    `为什么重要：${analysis.frontPage.whyItMatters}`,
+    "",
+    `标签：头版｜相关新闻 ${analysis.frontPage.relatedItemIds.length} 条`,
+    "",
+    "## 今日重点新闻",
+    "",
+    ...analysis.editorialItems.flatMap((item, index) => [
+      `### ${index + 1}. ${item.title}`,
       "",
-      `${hotspot.summary}`,
+      `标签：${item.tags.join("｜")}`,
       "",
-      `关联记录：${hotspot.relatedItemIds.join(", ")}`,
+      `简要总结：${item.summary}`,
+      "",
+      `二次理解：${item.interpretation}`,
+      ""
+    ]),
+    "## 主题脉络",
+    "",
+    ...analysis.themeBriefs.flatMap((brief, index) => [
+      `### ${index + 1}. ${brief.title}`,
+      "",
+      `导语：${brief.dek}`,
+      "",
+      brief.story,
+      "",
+      `标签：相关新闻 ${brief.relatedItemIds.length} 条`,
       ""
     ]),
     "## 重点事件深度分析",
@@ -26,6 +50,25 @@ export function renderMarkdown(analysis: Analysis, items: InsightItem[], metrics
       `### ${dive.title}`,
       "",
       dive.analysis,
+      ""
+    ]),
+    "## 整体评述",
+    "",
+    analysis.closingCommentary,
+    "",
+    "## 新闻来源内容摘要",
+    "",
+    ...items.flatMap((item, index) => [
+      `### ${index + 1}. ${item.title}`,
+      "",
+      `标签：${translateCategory(item.category)}｜${translateRiskLevel(item.riskLevel)}｜${item.source.name}｜${item.publishedAt.slice(0, 10)}`,
+      "",
+      `内容总结：${item.summary}`,
+      "",
+      "关键事实：",
+      ...item.keyFacts.slice(0, 3).map((fact) => `- ${fact}`),
+      "",
+      `证据片段：${formatEvidence(item.evidence[0]?.quote ?? "无")}`,
       ""
     ]),
     "## 趋势判断",
@@ -44,6 +87,10 @@ export function renderMarkdown(analysis: Analysis, items: InsightItem[], metrics
     "",
     renderTextChart(items),
     "",
+    "## 质量摘要",
+    "",
+    `Schema 通过率：${toPercent(metrics.schemaValidity)}｜证据覆盖率：${toPercent(metrics.evidenceCoverage)}｜报告完整度：${toPercent(metrics.reportCompleteness)}`,
+    "",
     "## 来源附录",
     "",
     ...analysis.sourceAppendix.map((source) => `- [${source.title}](${source.url}) - ${source.sourceName} (${source.id})`),
@@ -57,12 +104,25 @@ export function renderHtml(analysis: Analysis, items: InsightItem[], metrics: Me
   const categoryBars = renderCategoryBars(items);
   const impactBars = renderImpactBars(items);
   const riskMatrix = renderRiskMatrix(items);
-  const hotspots = analysis.topHotspots.map((hotspot) => `
+  const themeBriefs = analysis.themeBriefs.map((brief) => `
     <section class="panel">
-      <h3>${escapeHtml(hotspot.theme)}</h3>
-      <p>${escapeHtml(hotspot.summary)}</p>
-      <p class="meta">关联记录：${hotspot.relatedItemIds.map(escapeHtml).join(", ")}</p>
+      <h3>${escapeHtml(brief.title)}</h3>
+      <div class="badge-row">
+        <span class="badge">相关新闻 ${brief.relatedItemIds.length} 条</span>
+      </div>
+      <p class="dek">${escapeHtml(brief.dek)}</p>
+      <p>${escapeHtml(brief.story)}</p>
     </section>
+  `).join("");
+  const editorialItems = analysis.editorialItems.map((item, index) => `
+    <article class="panel">
+      <h3>${index + 1}. ${escapeHtml(item.title)}</h3>
+      <div class="badge-row">
+        ${item.tags.map((tag) => `<span class="badge">${escapeHtml(tag)}</span>`).join("")}
+      </div>
+      <p><strong>简要总结：</strong>${escapeHtml(item.summary)}</p>
+      <p><strong>二次理解：</strong>${escapeHtml(item.interpretation)}</p>
+    </article>
   `).join("");
 
   return `<!doctype html>
@@ -83,8 +143,14 @@ export function renderHtml(analysis: Analysis, items: InsightItem[], metrics: Me
     .meta { color: var(--muted); font-size: 14px; }
     .grid { display:grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
     .panel { border: 1px solid var(--line); background: var(--panel); border-radius: 8px; padding: 16px; }
+    .front-page { background:#f4f8f5; border-color:#b9cec8; }
+    .dek { color: var(--muted); font-weight: 600; }
     .metric { font-size: 28px; font-weight: 700; }
     .charts { display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .news-list { display:grid; grid-template-columns: 1fr; gap: 14px; }
+    .badge-row { display:flex; flex-wrap:wrap; gap:8px; margin: 8px 0 12px; }
+    .badge { border:1px solid var(--line); border-radius: 999px; padding: 4px 8px; font-size: 12px; color: var(--muted); background:#fff; }
+    .evidence { border-left: 3px solid var(--accent); padding-left: 12px; color: var(--muted); font-size: 14px; }
     .bar { display:flex; align-items:center; gap:10px; margin: 9px 0; }
     .label { width: 128px; font-size: 13px; color: var(--muted); }
     .track { flex:1; height: 12px; background:#e6eaee; border-radius: 4px; overflow:hidden; }
@@ -104,17 +170,51 @@ export function renderHtml(analysis: Analysis, items: InsightItem[], metrics: Me
       <p class="meta">生成时间：${escapeHtml(analysis.generatedAt)}；样本规模：${items.length} 条已校验 AI 新闻。</p>
     </header>
 
-    <section class="grid">
-      <div class="panel"><div class="metric">${toPercent(metrics.schemaValidity)}</div><div class="meta">Schema 通过率</div></div>
-      <div class="panel"><div class="metric">${toPercent(metrics.evidenceCoverage)}</div><div class="meta">证据覆盖率</div></div>
-      <div class="panel"><div class="metric">${toPercent(metrics.reportCompleteness)}</div><div class="meta">报告完整度</div></div>
+    <h2>头版头条</h2>
+    <section class="panel front-page">
+      <h3>${escapeHtml(analysis.frontPage.headline)}</h3>
+      <div class="badge-row">
+        <span class="badge">头版</span>
+        <span class="badge">相关新闻 ${analysis.frontPage.relatedItemIds.length} 条</span>
+      </div>
+      <p>${escapeHtml(analysis.frontPage.lead)}</p>
+      <p><strong>为什么重要：</strong>${escapeHtml(analysis.frontPage.whyItMatters)}</p>
     </section>
 
-    <h2>今日主要热点</h2>
-    ${hotspots}
+    <h2>今日重点新闻</h2>
+    <section class="news-list">
+      ${editorialItems}
+    </section>
+
+    <h2>主题脉络</h2>
+    ${themeBriefs}
 
     <h2>重点事件深度分析</h2>
     ${analysis.deepDives.map((dive) => `<section class="panel"><h3>${escapeHtml(dive.title)}</h3><p>${escapeHtml(dive.analysis)}</p></section>`).join("")}
+
+    <h2>整体评述</h2>
+    <section class="panel">
+      <p>${escapeHtml(analysis.closingCommentary)}</p>
+    </section>
+
+    <h2>新闻来源内容摘要</h2>
+    <section class="news-list">
+      ${items.map((item, index) => `
+        <article class="panel">
+          <h3>${index + 1}. ${escapeHtml(item.title)}</h3>
+          <div class="badge-row">
+            <span class="badge">来源：${escapeHtml(item.source.name)}</span>
+            <span class="badge">时间：${escapeHtml(item.publishedAt.slice(0, 10))}</span>
+            <span class="badge">类别：${escapeHtml(translateCategory(item.category))}</span>
+            <span class="badge">风险：${escapeHtml(translateRiskLevel(item.riskLevel))}</span>
+          </div>
+          <p><strong>内容总结：</strong>${escapeHtml(item.summary)}</p>
+          <p><strong>关键事实：</strong></p>
+          <ul>${item.keyFacts.slice(0, 3).map((fact) => `<li>${escapeHtml(fact)}</li>`).join("")}</ul>
+          <p class="evidence">证据片段：${escapeHtml(formatEvidence(item.evidence[0]?.quote ?? "无"))}</p>
+        </article>
+      `).join("")}
+    </section>
 
     <h2>趋势判断</h2>
     <ul>${analysis.trends.map((trend) => `<li>${escapeHtml(trend)}</li>`).join("")}</ul>
@@ -130,6 +230,13 @@ export function renderHtml(analysis: Analysis, items: InsightItem[], metrics: Me
       <div class="panel"><h3>类别分布</h3>${categoryBars}</div>
       <div class="panel"><h3>影响力排行</h3>${impactBars}</div>
       <div class="panel"><h3>风险态势</h3>${riskMatrix}</div>
+    </section>
+
+    <h2>质量摘要</h2>
+    <section class="grid">
+      <div class="panel"><div class="metric">${toPercent(metrics.schemaValidity)}</div><div class="meta">Schema 通过率</div></div>
+      <div class="panel"><div class="metric">${toPercent(metrics.evidenceCoverage)}</div><div class="meta">证据覆盖率</div></div>
+      <div class="panel"><div class="metric">${toPercent(metrics.reportCompleteness)}</div><div class="meta">报告完整度</div></div>
     </section>
 
     <h2>来源附录</h2>
@@ -221,4 +328,16 @@ function translateRiskLevel(riskLevel: InsightItem["riskLevel"]): string {
     high: "高风险"
   } satisfies Record<InsightItem["riskLevel"], string>;
   return labels[riskLevel];
+}
+
+function formatEvidence(value: string): string {
+  const cleaned = value
+    .replace(/<[^>]+>/g, " ")
+    .replace(/!\[[^\]]*]\([^)]*\)/g, " ")
+    .replace(/\[[^\]]+]\([^)]*\)/g, (match) => match.replace(/^\[|\]\([^)]*\)$/g, ""))
+    .replace(/https?:\/\/\S+/g, " ")
+    .replace(/\b(Menu|Advertisement|Subscribe|Newsletter|Skip to main content|TOP STORIES|SECTIONS)\b/gi, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  return cleaned.length > 220 ? `${cleaned.slice(0, 219)}…` : cleaned;
 }

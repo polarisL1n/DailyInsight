@@ -22,7 +22,7 @@
       "keyFacts": [
         "OpenAI 于 2026-06-03 发布或报道该信息。",
         "该信息被归类为「政策」，事件类型为「监管」。",
-        "OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security."
+        "新闻正文要点：OpenAI outlined a three-part strategy for frontier AI governance, including a national framework, a stronger federal AI safety institution, and a broader resilience plan for public safety and national security."
       ],
       "impactScore": 5,
       "sentiment": "positive",
@@ -73,7 +73,7 @@
       "keyFacts": [
         "Anthropic 于 2026-05-28 发布或报道该信息。",
         "该信息被归类为「模型」，事件类型为「发布」。",
-        "Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency."
+        "新闻正文要点：Anthropic announced Claude Opus 4.8, describing stronger performance across coding, agentic tasks, professional work, and long-running consistency."
       ],
       "impactScore": 4,
       "sentiment": "positive",
@@ -119,7 +119,7 @@
       "keyFacts": [
         "Anthropic 于 2026-05-28 发布或报道该信息。",
         "该信息被归类为「融资」，事件类型为「投资」。",
-        "Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools."
+        "新闻正文要点：Anthropic announced a large Series H financing round and emphasized accelerating enterprise demand for Claude, Claude Code, and related workplace AI tools."
       ],
       "impactScore": 4,
       "sentiment": "positive",
@@ -162,7 +162,7 @@
       "keyFacts": [
         "AP News 于 2026-06-01 发布或报道该信息。",
         "该信息被归类为「融资」，事件类型为「投资」。",
-        "AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies."
+        "新闻正文要点：AP reported that Anthropic is moving toward a public listing after a confidential SEC filing, signaling investor appetite for frontier AI companies."
       ],
       "impactScore": 4,
       "sentiment": "positive",
@@ -205,7 +205,7 @@
       "keyFacts": [
         "Washington Post 于 2026-06-02 发布或报道该信息。",
         "该信息被归类为「政策」，事件类型为「监管」。",
-        "Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk."
+        "新闻正文要点：Washington Post coverage described a US executive order designed to give government agencies an earlier view into advanced AI model capabilities, especially around cyber risk."
       ],
       "impactScore": 4,
       "sentiment": "mixed",
@@ -252,7 +252,7 @@
       "keyFacts": [
         "OpenAI Help Center 于 2026-06-04 发布或报道该信息。",
         "该信息被归类为「模型」，事件类型为「发布」。",
-        "OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management."
+        "新闻正文要点：OpenAI Help Center release notes listed upcoming ChatGPT model retirements, including GPT-4.5 and o3 timelines, highlighting faster model lifecycle management."
       ],
       "impactScore": 4,
       "sentiment": "neutral",
@@ -302,7 +302,7 @@
       "keyFacts": [
         "OpenAI 于 2026-05-18 发布或报道该信息。",
         "该信息被归类为「产品」，事件类型为「合作」。",
-        "OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options."
+        "新闻正文要点：OpenAI announced a partnership with Dell Technologies to bring Codex into hybrid and on-premises enterprise settings, pointing to demand for controlled deployment options."
       ],
       "impactScore": 5,
       "sentiment": "positive",
@@ -356,7 +356,7 @@
       "keyFacts": [
         "Anthropic 于 2026-04-01 发布或报道该信息。",
         "该信息被归类为「基础设施」，事件类型为「合作」。",
-        "Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling."
+        "新闻正文要点：Anthropic described expanded infrastructure work with Google and Broadcom for next-generation compute, citing fast-growing Claude demand and the need for disciplined scaling."
       ],
       "impactScore": 4,
       "sentiment": "positive",
@@ -399,7 +399,7 @@
       "keyFacts": [
         "Washington Post 于 2026-06-05 发布或报道该信息。",
         "该信息被归类为「政策」，事件类型为「监管」。",
-        "Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research."
+        "新闻正文要点：Washington Post reported on Anthropic arguments for industry coordination if AI risks grow faster than societal safeguards and alignment research."
       ],
       "impactScore": 3,
       "sentiment": "mixed",
@@ -442,7 +442,7 @@
       "keyFacts": [
         "ProdDraft 于 2026-06-07 发布或报道该信息。",
         "该信息被归类为「模型」，事件类型为「采用」。",
-        "A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model."
+        "新闻正文要点：A June LLM market analysis argued that Google is integrating models across product surfaces rather than relying only on API access as the primary business model."
       ],
       "impactScore": 3,
       "sentiment": "neutral",
@@ -484,7 +484,7 @@
       "keyFacts": [
         "机器之心 于 2026-06-06 发布或报道该信息。",
         "该信息被归类为「应用」，事件类型为「采用」。",
-        "中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。"
+        "新闻正文要点：中文科技媒体持续报道多模态模型、代码智能体和企业 AI 应用落地，反映国内社区对应用效率和模型能力边界的关注。"
       ],
       "impactScore": 2,
       "sentiment": "neutral",
@@ -526,7 +526,7 @@
       "keyFacts": [
         "量子位 于 2026-06-06 发布或报道该信息。",
         "该信息被归类为「产品」，事件类型为「采用」。",
-        "中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。"
+        "新闻正文要点：中文 AI 媒体报道代码生成、智能体开发环境和企业研发流程结合，显示 AI 编程从个人效率工具转向组织级工程系统。"
       ],
       "impactScore": 3,
       "sentiment": "positive",

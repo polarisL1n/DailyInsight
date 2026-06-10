@@ -27,6 +27,11 @@ function calculateReportCompleteness(analysis: Analysis, markdown: string): numb
     analysis.trends.length >= 3,
     analysis.risks.length > 0,
     analysis.opportunities.length > 0,
+    markdown.includes("## 头版头条"),
+    markdown.includes("## 今日重点新闻"),
+    markdown.includes("## 主题脉络"),
+    markdown.includes("## 整体评述"),
+    markdown.includes("## 新闻来源内容摘要"),
     markdown.includes("## 可视化展示"),
     markdown.includes("## 来源附录")
   ];

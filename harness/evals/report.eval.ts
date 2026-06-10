@@ -24,7 +24,9 @@ describe("report eval", () => {
     });
     const metrics = calculateMetrics({ extractedCount: extracted.length, validation, analysis, markdown });
 
-    expect(markdown).toContain("## 今日主要热点");
+    expect(markdown).toContain("## 头版头条");
+    expect(markdown).toContain("## 今日重点新闻");
+    expect(markdown).toContain("## 整体评述");
     expect(markdown).toContain("## 可视化展示");
     expect(metrics.reportCompleteness).toBeGreaterThanOrEqual(0.9);
   });
